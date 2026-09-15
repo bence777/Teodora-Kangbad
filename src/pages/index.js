@@ -9,7 +9,7 @@ import { localBusinessSchema } from "../lib/seo";
 const moments = {
   ruhe: { label: "Ruhe", title: "Mein Kopf läuft noch weiter.", text: "Du musst ihn nicht abschalten. Du darfst erst einmal nur liegen, hören und merken, dass gerade nichts von dir verlangt wird." },
   gemeinsam: { label: "Gemeinsam", title: "Wir brauchen Zeit ohne To-do-Liste.", text: "Für Paare oder Mutter und Kind kann eine gemeinsame Klangzeit ein bewusst unverplanter Moment sein – ohne Programm und ohne Leistung." },
-  ort: { label: "Vor Ort", title: "Ich kann nicht gut ins Studio kommen.", text: "Nach persönlicher Absprache sind Hausbesuche sowie Klangbegleitungen in Pflege- und Hospizeinrichtungen vorgesehen." },
+  ort: { label: "Vor Ort", title: "Ich kann nicht gut ins Studio kommen.", text: "Nach persönlicher Absprache komme ich für ausgewählte Angebote auch zu dir nach Hause oder in Pflege- und Hospizeinrichtungen." },
 };
 
 const businessSchema = localBusinessSchema();
@@ -47,7 +47,7 @@ export default function Home() {
           </Container>
         </Box>
 
-        <Section kicker="Die Idee dahinter" title="Ruhe ist hier keine Aufgabe, die du auch noch erledigen musst." intro="Die Vorlage beschreibt Klangmeditation als geschützten Raum ohne Leistungsdruck. Genau das ist der Kern der gesamten Seite.">
+        <Section kicker="Die Idee dahinter" title="Ruhe ist hier keine Aufgabe, die du auch noch erledigen musst." intro="Klangmeditation darf sich leicht anfühlen: Du musst nichts beweisen, nichts richtig machen und auch nicht schon entspannt ankommen.">
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={7} maxW="900px">
             <Text color="#303833" fontSize="16px" lineHeight="1.8">Du machst es dir bequem, schließt die Augen und darfst einfach wahrnehmen. Du musst weder meditieren können noch versuchen, einen bestimmten Zustand zu erzwingen.</Text>
             <Text color={C.muted} fontSize="15px" lineHeight="1.8">Jede Sitzung orientiert sich an deiner Tagesform. Kristall- und tibetische Klangschalen schaffen dabei einen ruhigen Rahmen, der durch Atem, Stille und einen behutsamen Abschluss ergänzt wird.</Text>
@@ -70,7 +70,7 @@ export default function Home() {
 
         <Box py={{ base: 4, md: 6 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: "1.2fr .8fr" }} gap={4}>
           <Photo src={IMAGES.bowls} alt="Traditionelle Klangschalen" height={{ base: "390px", md: "530px" }} />
-          <Flex bg={C.mist} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" minH={{ base: "350px", md: "530px" }}><Kicker>Kristall & Bronze</Kicker><Box><Heading fontSize={{ base: "30px", md: "40px" }} lineHeight="1.03" letterSpacing="-.045em" fontWeight="560">Zwei Klangwelten, die bewusst verschieden bleiben.</Heading><Text mt={5} color="#526058" fontSize="14px" lineHeight="1.8">Die Kristallschalen bringen klare, helle Töne in den Raum; die traditionellen tibetischen Schalen werden in der Vorlage als tiefer und obertonreicher beschrieben. Auf der Klangmeditations-Seite kannst du beide genauer kennenlernen.</Text><Action href="/klangmeditation" secondary mt={6}>Mehr zu den Schalen</Action></Box></Flex>
+          <Flex bg={C.mist} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" minH={{ base: "350px", md: "530px" }}><Kicker>Kristall & Bronze</Kicker><Box><Heading fontSize={{ base: "30px", md: "40px" }} lineHeight="1.03" letterSpacing="-.045em" fontWeight="560">Zwei Klangwelten, die bewusst verschieden bleiben.</Heading><Text mt={5} color="#526058" fontSize="14px" lineHeight="1.8">Kristallschalen bringen klare, helle Töne in den Raum, tibetische Klangschalen klingen tiefer und obertonreicher. In meinen Sitzungen dürfen sich beide Klangwelten ganz natürlich ergänzen.</Text><Action href="/klangmeditation" secondary mt={6}>Mehr zu den Schalen</Action></Box></Flex>
         </Grid></Container></Box>
 
         <Section kicker="Angebote" title="Nicht jeder Mensch braucht denselben Rahmen." intro="Im Studio, gemeinsam oder nach Absprache vor Ort – die Form darf zur Situation passen.">
@@ -82,7 +82,7 @@ export default function Home() {
 
         <Box py={{ base: 14, md: 20 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: ".9fr 1.1fr" }} gap={4}><Photo src={IMAGES.studio} alt="Ruhige Studioatmosphäre" height={{ base:"390px",md:"560px" }} /><Flex bg={C.slate} rounded="32px" p={{ base:6,md:8 }} direction="column" justify="center"><Kicker>Über mich</Kicker><Display mt={5} maxW="640px">Vom Suchen zum Ankommen.</Display><Text mt={6} color="#4E5B60" fontSize="15px" lineHeight="1.8" maxW="650px">Mein Name ist Teodora Abel. Seit 15 Jahren begleite ich als Heilerziehungspflegerin Menschen mit Behinderung. Eine längere Rundreise durch Nepal vertiefte meine Beschäftigung mit Meditation, Buddhismus und traditionellen Klangschalen.</Text><Text mt={4} color="#5E696D" fontSize="15px" lineHeight="1.8" maxW="650px">Später kamen Transzendentale Meditation und eine fundierte Ausbildung im Bereich der Kristallklangschalen hinzu. Heute verbinde ich diese Erfahrungen in einem ruhigen, persönlichen Angebot.</Text><Action href="/ueber-mich" secondary mt={6} alignSelf="flex-start">Meine Geschichte</Action></Flex></Grid></Container></Box>
 
-        <Section kicker="Erfahrungen" title="Nicht jede Sitzung fühlt sich gleich an – und genau das darf so sein." intro="Die gelieferten Kundenstimmen reichen von tiefer Entspannung bis zu ehrlicher Skepsis. Diese Bandbreite wirkt glaubwürdiger als perfekte Versprechen.">
+        <Section kicker="Erfahrungen" title="Nicht jede Sitzung fühlt sich gleich an – und genau das darf so sein." intro="Manche Menschen finden schnell in tiefe Ruhe, andere brauchen etwas Zeit. Die Erfahrungen sind unterschiedlich – und genau das darf so sein.">
           <Grid templateColumns={{ base:"1fr", md:"repeat(3,1fr)" }} gap={3}>{REVIEWS.slice(7,10).map(([quote,author])=><Box key={author} bg={C.paper} border="1px solid rgba(17,21,18,.06)" rounded="24px" p={6}><Text fontFamily='Georgia, "Times New Roman", serif' fontSize="19px" lineHeight="1.5" color="#2B322E">“{quote}”</Text><Text mt={5} color={C.muted} fontSize="11px" fontWeight="760">{author}</Text></Box>)}</Grid>
           <Action href="/erfahrungen" secondary mt={7}>Mehr Erfahrungen</Action>
         </Section>

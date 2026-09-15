@@ -77,7 +77,7 @@ export default function ServiceLanding({ service }) {
           </Container>
         </Box>
 
-        <Section kicker="Für wen?" title="Ein passender Rahmen beginnt damit, die Situation ernst zu nehmen." intro={service.audience}>
+        <Section kicker="Für wen?" title="Damit du dich wirklich gut aufgehoben fühlst." intro={service.audience}>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {service.details.map(([title, text], index) => (
               <Box key={title} bg={index === 1 ? C.mist : C.paper} rounded="24px" p={6} border="1px solid rgba(17,21,18,.06)">
@@ -94,10 +94,10 @@ export default function ServiceLanding({ service }) {
             <Grid templateColumns={{ base: "1fr", lg: "250px 1fr" }} gap={{ base: 7, lg: 13 }} alignItems="start">
               <Box>
                 <Kicker>Preise</Kicker>
-                <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Aktuelle Preise laut bereitgestellter Preisliste. Mehrfachkarten gelten für dieselbe Leistung und Sitzungsdauer.</Text>
+                <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Hier findest du die aktuellen Preise für dieses Angebot. Wenn du dir mehrere Auszeiten gönnen möchtest, sind auch 3er- und 5er-Karten möglich.</Text>
               </Box>
               <Box>
-                <Display>Ein Termin oder mehrere ruhige Auszeiten.</Display>
+                <Display>Eine Auszeit für heute – oder gleich ein bisschen mehr Zeit für dich.</Display>
                 <Box mt={{ base: 7, md: 9 }}><PriceCards serviceId={service.id} /></Box>
                 <Text mt={4} color={C.muted} fontSize="11px" lineHeight="1.7">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</Text>
               </Box>
@@ -108,7 +108,7 @@ export default function ServiceLanding({ service }) {
         <Container maxW="1400px" px={{ base: 3, md: 5 }}>
           <Box bg={C.ink} color="white" rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }}>
             <Grid templateColumns={{ base: "1fr", lg: "1fr .8fr" }} gap={{ base: 8, lg: 14 }} alignItems="end">
-              <Box><Kicker light>So läuft es ab</Kicker><Display light mt={5}>Persönlich abgestimmt, aber nie kompliziert.</Display></Box>
+              <Box><Kicker light>So läuft es ab</Kicker><Display light mt={5}>Persönlich, ruhig und ganz ohne komplizierten Ablauf.</Display></Box>
               <Box>
                 <Text color="rgba(255,255,255,.67)" fontSize="14px" lineHeight="1.8">Vor dem Termin gibt es ein kurzes Vorgespräch. Danach folgt die eigentliche Klangzeit mit Kristall- und tibetischen Klangschalen, anschließend bewusstes Nachspüren und ein ruhiger Abschluss.</Text>
                 <Action href="/ablauf" light secondary mt={6}>Ablauf im Detail</Action>
@@ -128,12 +128,12 @@ export default function ServiceLanding({ service }) {
           </Grid>
         </Section>
 
-        <Section kicker="Weitere Angebote" title="Vielleicht passt ein anderer Rahmen besser." intro="Alle Leistungen haben denselben Grundgedanken: möglichst wenig Leistungsdruck und so viel individuelle Abstimmung wie nötig." compact>
+        <Section kicker="Weitere Angebote" title="Vielleicht passt ein anderer Rahmen besser." intro="Vielleicht fühlt sich ein anderes Angebot für dich noch stimmiger an. Bei allen gilt: so wenig Druck wie möglich und so viel persönliche Abstimmung wie du brauchst." compact>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {related.map((item) => (
               <Flex key={item.id} bg={C.paper} rounded="22px" p={5} direction="column" justify="space-between" minH="210px" border="1px solid rgba(17,21,18,.06)">
                 <Box><Kicker>{item.eyebrow}</Kicker><Heading mt={4} fontSize="19px" fontWeight="650">{item.cardTitle}</Heading><Text mt={3} color={C.muted} fontSize="12px" lineHeight="1.7">{item.short}</Text></Box>
-                <Box as="a" href={`/klangmeditation/${item.slug}`} mt={5} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Leistung ansehen</Box>
+                <Box as="a" href={`/klangmeditation/${item.slug}`} mt={5} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Mehr erfahren</Box>
               </Flex>
             ))}
           </Grid>

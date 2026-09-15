@@ -27,8 +27,8 @@ export default function Preise() {
       <SiteShell>
         <PageHero
           kicker="Preise"
-          title="Klare Preise, bevor du einen Termin vereinbarst."
-          text="Hier findest du die aktuelle Preisliste für Einzelpersonen, Paare, Mutter-Kind, Schwangerschaft sowie die individuellen Vor-Ort-Angebote. Mehrfachkarten sind direkt mit ihrem Gesamtpreis angegeben."
+          title="Damit du vorher ganz in Ruhe weißt, was auf dich zukommt."
+          text="Hier findest du alle Preise für Klangmeditation auf einen Blick – für Einzelpersonen, Paare, Mutter & Kind, Schwangerschaft und meine Vor-Ort-Angebote. Wenn du öfter kommen möchtest, findest du auch die Preise für 3er- und 5er-Karten."
         >
           <Flex mt={6} gap={3} wrap="wrap">
             <Action href={SITE.phoneHref}>Termin vereinbaren</Action>
@@ -39,7 +39,7 @@ export default function Preise() {
         <Section
           kicker="Preisliste"
           title="Alle Sitzungen auf einen Blick."
-          intro="Die angegebenen Rabatte und Vergleichspreise wurden aus der bereitgestellten Preisliste übernommen."
+          intro="Alle Preise sind transparent aufgeführt, damit du vor der Terminvereinbarung in Ruhe vergleichen kannst."
           side={false}
         >
           <Box display="grid" gap={{ base: 8, md: 10 }}>
@@ -61,7 +61,7 @@ export default function Preise() {
 
         <Container maxW="1240px" px={{ base: 5, md: 7 }} pb={{ base: 10, md: 16 }}>
           <Notice>
-            Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Bei Vor-Ort-Terminen, besonderen organisatorischen Anforderungen oder Gruppenanfragen werden Details persönlich abgestimmt; dafür wurden keine zusätzlichen Kosten erfunden.
+            Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Bei Vor-Ort-Terminen oder individuellen Gruppenanfragen besprechen wir organisatorische Details und mögliche zusätzliche Kosten immer vorher persönlich.
           </Notice>
           <Flex mt={6} gap={3} wrap="wrap">
             <Action href={SITE.phoneHref}>{SITE.phoneDisplay}</Action>

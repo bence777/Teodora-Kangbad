@@ -11,13 +11,13 @@ const instruments = {
   kristall: {
     label: "Kristall",
     title: "Klare, lange und sphärische Töne.",
-    text: "Die gefrosteten Kristallklangschalen werden aus Quarzkristall gefertigt. Teodora arbeitet mit einem Set aus sieben Schalen. Das verwendete Set ist laut ihrer Beschreibung auf 432 Hz gestimmt; daraus wird bewusst kein medizinischer oder naturwissenschaftlicher Wirkungsnachweis abgeleitet.",
+    text: "Meine gefrosteten Kristallklangschalen bestehen aus Quarzkristall. Ich arbeite mit einem Set aus sieben Schalen, das auf 432 Hz gestimmt ist. Für mich steht dabei nicht ein Wirkversprechen im Mittelpunkt, sondern ihr klarer, lange nachklingender Klang.",
     notes: ["7er-Set", "Quarzkristall", "432-Hz-Stimmung", "helle Resonanz"],
   },
   tibet: {
     label: "Tibetische Schalen",
     title: "Tiefere Resonanzen mit vielen Obertönen.",
-    text: "Die traditionellen Metallschalen werden in der bereitgestellten Beschreibung als handgefertigt im Kathmandutal bezeichnet. Teodora nutzt ein 9er-Set. Ihr Klangbild ist tiefer und obertonreicher als das der Kristallschalen.",
+    text: "Meine traditionellen tibetischen Klangschalen sind handgefertigt und stammen aus dem Kathmandutal. Ich arbeite mit einem 9er-Set; ihr Klang ist tiefer und obertonreicher als der der Kristallschalen.",
     notes: ["9er-Set", "Kathmandutal", "handgefertigt", "tiefe Obertöne"],
   },
 };
@@ -30,7 +30,7 @@ export default function Klangmeditation() {
     <>
       <Seo title="Klangmeditation in Mülheim mit Kristall- & Klangschalen" description="Klangmeditation in Mülheim an der Ruhr mit Kristallklangschalen und tibetischen Klangschalen. Erfahre Ablauf, Instrumente, Angebote und Preise bei Teodora Abel." path="/klangmeditation" schema={schemas} />
       <SiteShell>
-        <PageHero kicker="Klangmeditation in Mülheim" title="Du musst nicht still werden. Du darfst erst einmal nur zuhören." text="Klang ist hier kein Test deiner Meditationsfähigkeit. Die Sitzung ist als geschützter Rahmen gedacht, in dem du liegen, wahrnehmen und für eine Weile nichts leisten musst." image={IMAGES.bowls} imageAlt="Kristall- und tibetische Klangschalen für Klangmeditation in Mülheim" tone="dark">
+        <PageHero kicker="Klangmeditation in Mülheim" title="Du musst nicht still werden. Du darfst erst einmal nur zuhören." text="Du musst weder meditieren können noch deinen Kopf auf Knopfdruck ausschalten. Du darfst es dir einfach bequem machen, zuhören und für eine Weile nichts leisten müssen." image={IMAGES.bowls} imageAlt="Kristall- und tibetische Klangschalen für Klangmeditation in Mülheim" tone="dark">
           <Flex mt={6} gap={3} wrap="wrap"><Action href="/angebote" light>Angebote ansehen</Action><Action href="/preise" light secondary>Preise</Action></Flex>
         </PageHero>
 
@@ -70,10 +70,10 @@ export default function Klangmeditation() {
         <Container maxW="1400px" px={{ base: 3, md: 5 }}>
           <Box bg={C.slate} rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }}>
             <Grid templateColumns={{ base: "1fr", lg: ".8fr 1.2fr" }} gap={{ base: 8, lg: 14 }}>
-              <Box><Kicker>Entspannung verständlich eingeordnet</Kicker><Display mt={5}>Kein Frequenzversprechen, sondern ein bewusst ruhiger Rahmen.</Display></Box>
+              <Box><Kicker>Entspannung verständlich eingeordnet</Kicker><Display mt={5}>Nicht die perfekte Frequenz zählt, sondern wie du dich in diesem Moment fühlst.</Display></Box>
               <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={3}>
-                <Box bg="rgba(255,255,255,.55)" rounded="22px" p={5}><Heading fontSize="17px" fontWeight="700">Nervensystem & Ruhe</Heading><Text mt={3} color="#536166" fontSize="13px" lineHeight="1.75">Ruhige Umgebung, langsames Atmen und wenig äußere Anforderungen können Entspannung unterstützen. Die Website macht daraus keine garantierte körperliche Wirkung.</Text></Box>
-                <Box bg="rgba(255,255,255,.55)" rounded="22px" p={5}><Heading fontSize="17px" fontWeight="700">Erleben statt Diagnose</Heading><Text mt={3} color="#536166" fontSize="13px" lineHeight="1.75">Menschen erleben Klang unterschiedlich: manche sehr ruhig, andere emotional oder schlicht angenehm. Keine dieser Reaktionen wird als medizinischer Befund interpretiert.</Text></Box>
+                <Box bg="rgba(255,255,255,.55)" rounded="22px" p={5}><Heading fontSize="17px" fontWeight="700">Nervensystem & Ruhe</Heading><Text mt={3} color="#536166" fontSize="13px" lineHeight="1.75">Eine ruhige Umgebung, langsames Atmen und wenig äußere Anforderungen können dabei helfen, zur Ruhe zu kommen. Wie du die Klänge erlebst, darf ganz individuell sein.</Text></Box>
+                <Box bg="rgba(255,255,255,.55)" rounded="22px" p={5}><Heading fontSize="17px" fontWeight="700">Erleben statt Diagnose</Heading><Text mt={3} color="#536166" fontSize="13px" lineHeight="1.75">Jeder Mensch erlebt Klang anders: manchmal sehr ruhig, manchmal emotional und manchmal einfach angenehm. Es gibt kein richtiges Gefühl, das entstehen muss.</Text></Box>
               </Grid>
             </Grid>
           </Box>

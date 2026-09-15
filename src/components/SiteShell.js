@@ -217,10 +217,10 @@ function Footer() {
               fontWeight="560"
               maxW="610px"
             >
-              Du musst noch nicht wissen, was du brauchst. Wir können erst einmal sprechen.
+              Du musst noch nicht genau wissen, was zu dir passt. Ruf mich gern einfach an.
             </Heading>
             <Text mt={5} maxW="560px" color="rgba(255,255,255,.62)" fontSize="13px" lineHeight="1.75">
-              Klangmeditation in Mülheim an der Ruhr – persönlich im Studio oder, je nach Angebot, auch vor Ort.
+              Klangmeditation in Mülheim an der Ruhr – persönlich, ruhig und mit Zeit für das, was du gerade brauchst.
             </Text>
             <Flex mt={7} gap={3} wrap="wrap">
               <Action href={SITE.phoneHref} light>0174 7755331</Action>

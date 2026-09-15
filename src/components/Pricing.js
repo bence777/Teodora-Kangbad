@@ -43,7 +43,7 @@ export function PriceIntro() {
     <Box>
       <Kicker>Transparente Preise</Kicker>
       <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75" maxW="620px">
-        Die Preise stammen aus der aktuellen Preisliste. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Termine werden persönlich vereinbart.
+        Alle Preise findest du hier transparent auf einen Blick. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Deinen Termin vereinbaren wir am liebsten persönlich.
       </Text>
     </Box>
   );
