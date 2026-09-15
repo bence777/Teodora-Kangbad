@@ -6,7 +6,7 @@ export default function Breadcrumbs({ items = [] }) {
     <Flex as="nav" aria-label="Breadcrumb" gap={2} align="center" wrap="wrap" color={C.muted} fontSize="11px" lineHeight="1.5">
       {items.map((item, index) => (
         <Flex key={`${item.href || "current"}-${item.label}`} gap={2} align="center">
-          {index > 0 && <Text aria-hidden="true" color="#A8B0AB">/</Text>}
+          {index > 0 && <Text aria-hidden="true" color="#B5A487">/</Text>}
           {item.href ? (
             <Box as="a" href={item.href} _hover={{ color: C.ink, textDecoration: "none" }}>{item.label}</Box>
           ) : (

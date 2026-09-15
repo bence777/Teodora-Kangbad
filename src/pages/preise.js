@@ -61,7 +61,7 @@ export default function Preise() {
 
         <Container maxW="1240px" px={{ base: 5, md: 7 }} pb={{ base: 10, md: 16 }}>
           <Notice>
-            Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Bei Vor-Ort-Terminen oder individuellen Gruppenanfragen besprechen wir organisatorische Details und mögliche zusätzliche Kosten immer vorher persönlich.
+            Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Bei Hausbesuchen und anderen Vor-Ort-Terminen kommen zum Sitzungspreis Fahrtkosten für Anfahrt und Benzin hinzu. Die Höhe richtet sich nach der Entfernung und wird immer vor dem Termin transparent mit dir abgesprochen. Individuelle Gruppenanfragen besprechen wir ebenfalls persönlich.
           </Notice>
           <Flex mt={6} gap={3} wrap="wrap">
             <Action href={SITE.phoneHref}>{SITE.phoneDisplay}</Action>

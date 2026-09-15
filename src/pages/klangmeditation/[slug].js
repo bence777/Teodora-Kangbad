@@ -44,7 +44,7 @@ export default function ServiceLanding({ service }) {
       <SiteShell>
         <Box pt={{ base: 4, md: 6 }}>
           <Container maxW="1400px" px={{ base: 3, md: 5 }}>
-            <Box bg={C.paper} rounded={{ base: "26px", md: "36px" }} overflow="hidden" border="1px solid rgba(17,21,18,.06)">
+            <Box bg={C.paper} rounded={{ base: "26px", md: "36px" }} overflow="hidden" border="1px solid rgba(182,147,86,.15)">
               <Grid templateColumns={{ base: "1fr", lg: "1.02fr .98fr" }}>
                 <Flex direction="column" justify="space-between" p={{ base: 6, md: 8, lg: 9 }} minH={{ lg: "610px" }}>
                   <Box>
@@ -80,8 +80,8 @@ export default function ServiceLanding({ service }) {
         <Section kicker="Für wen?" title="Damit du dich wirklich gut aufgehoben fühlst." intro={service.audience}>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {service.details.map(([title, text], index) => (
-              <Box key={title} bg={index === 1 ? C.mist : C.paper} rounded="24px" p={6} border="1px solid rgba(17,21,18,.06)">
-                <Text color="#9AA19D" fontSize="10px" fontWeight="800">0{index + 1}</Text>
+              <Box key={title} bg={index === 1 ? C.mist : C.paper} rounded="24px" p={6} border="1px solid rgba(182,147,86,.15)">
+                <Text color="#A48F6B" fontSize="10px" fontWeight="800">0{index + 1}</Text>
                 <Heading mt={5} fontSize="19px" letterSpacing="-.03em" fontWeight="650">{title}</Heading>
                 <Text mt={3} color={C.muted} fontSize="13px" lineHeight="1.75">{text}</Text>
               </Box>
@@ -99,6 +99,7 @@ export default function ServiceLanding({ service }) {
               <Box>
                 <Display>Eine Auszeit für heute – oder gleich ein bisschen mehr Zeit für dich.</Display>
                 <Box mt={{ base: 7, md: 9 }}><PriceCards serviceId={service.id} /></Box>
+                {service.tags?.includes("vor-ort") && <Text mt={4} color={C.muted} fontSize="12px" lineHeight="1.7"><strong>Bei Hausbesuchen / Vor-Ort-Terminen:</strong> Zum Sitzungspreis kommen Fahrtkosten für Anfahrt und Benzin hinzu. Die genaue Höhe richtet sich nach der Entfernung und wird vorher transparent abgesprochen.</Text>}
                 <Text mt={4} color={C.muted} fontSize="11px" lineHeight="1.7">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</Text>
               </Box>
             </Grid>
@@ -131,7 +132,7 @@ export default function ServiceLanding({ service }) {
         <Section kicker="Weitere Angebote" title="Vielleicht passt ein anderer Rahmen besser." intro="Vielleicht fühlt sich ein anderes Angebot für dich noch stimmiger an. Bei allen gilt: so wenig Druck wie möglich und so viel persönliche Abstimmung wie du brauchst." compact>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {related.map((item) => (
-              <Flex key={item.id} bg={C.paper} rounded="22px" p={5} direction="column" justify="space-between" minH="210px" border="1px solid rgba(17,21,18,.06)">
+              <Flex key={item.id} bg={C.paper} rounded="22px" p={5} direction="column" justify="space-between" minH="210px" border="1px solid rgba(182,147,86,.15)">
                 <Box><Kicker>{item.eyebrow}</Kicker><Heading mt={4} fontSize="19px" fontWeight="650">{item.cardTitle}</Heading><Text mt={3} color={C.muted} fontSize="12px" lineHeight="1.7">{item.short}</Text></Box>
                 <Box as="a" href={`/klangmeditation/${item.slug}`} mt={5} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Mehr erfahren</Box>
               </Flex>

@@ -17,7 +17,7 @@ export function PriceCards({ serviceId, compact = false }) {
           bg={index === 0 ? C.ink : C.paper}
           color={index === 0 ? "white" : C.ink}
           border="1px solid"
-          borderColor={index === 0 ? C.ink : "rgba(17,21,18,.07)"}
+          borderColor={index === 0 ? C.ink : "rgba(182,147,86,.16)"}
         >
           <Box>
             <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color={index === 0 ? "rgba(255,255,255,.55)" : C.muted}>{item.label}</Text>
@@ -27,7 +27,7 @@ export function PriceCards({ serviceId, compact = false }) {
             <Heading fontSize={compact ? "30px" : "38px"} letterSpacing="-.04em" fontWeight="620">{item.price} €</Heading>
             {item.oldPrice && (
               <Flex mt={2} gap={2} align="center" wrap="wrap">
-                <Text as="span" textDecoration="line-through" fontSize="12px" color={index === 0 ? "rgba(255,255,255,.48)" : "#8A938E"}>{item.oldPrice} €</Text>
+                <Text as="span" textDecoration="line-through" fontSize="12px" color={index === 0 ? "rgba(255,255,255,.48)" : "#9B8D75"}>{item.oldPrice} €</Text>
                 <Box px={2.5} py={1} rounded="999px" bg={index === 0 ? "rgba(255,255,255,.1)" : C.soft} fontSize="9px" fontWeight="800">{item.discount}</Box>
               </Flex>
             )}

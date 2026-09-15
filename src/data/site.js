@@ -8,7 +8,7 @@ export const SITE = {
   address: ["Thomasstraße 25", "45473 Mülheim an der Ruhr"],
   street: "Thomasstraße 25",
   postalCode: "45473",
-  hours: "Montag–Samstag · 15:00–19:00 Uhr",
+  hours: "Klangsitzungen & Terminvereinbarung · Montag–Samstag · 15:00–19:00 Uhr",
   seoImage:
     "https://images.unsplash.com/photo-1738193225119-ff333c17ead7?auto=format&fit=crop&q=86&w=1600",
 };
@@ -25,6 +25,7 @@ export const IMAGES = {
 export const NAV = [
   { label: "Klangmeditation", href: "/klangmeditation" },
   { label: "Angebote", href: "/angebote" },
+  { label: "Für wen?", href: "/fuer-wen" },
   { label: "Preise", href: "/preise" },
   { label: "Ablauf", href: "/ablauf" },
   { label: "Über mich", href: "/ueber-mich" },
@@ -46,7 +47,7 @@ export const SERVICES = [
     kicker: "Einzelsitzung in Mülheim",
     heroTitle: "Eine Stunde, in der niemand etwas von dir braucht.",
     heroText: "Bei der Einzelsitzung geht es ganz um dich. Wir sprechen kurz darüber, wie es dir heute geht und was du dir für diese Zeit wünschst. Danach darfst du es dir bequem machen, zuhören und einfach da sein.",
-    audience: "Für Menschen, die sich bewusst Zeit allein nehmen möchten – besonders dann, wenn Alltag, Termine oder ein voller Kopf wenig Raum für Ruhe lassen.",
+    audience: "Für dich, wenn du dir endlich einmal Zeit nur für dich wünschst – besonders an Tagen, an denen Termine, Gedanken oder Verantwortung kaum Platz zum Durchatmen lassen.",
     details: [
       ["Persönliches Vorgespräch", "Bevor wir beginnen, nehmen wir uns kurz Zeit für dich: Wie geht es dir heute und was würde dir gerade guttun?"],
       ["Kristall & Bronze", "Die Klangreise verbindet gefrostete Kristallklangschalen mit traditionellen tibetischen Klangschalen."],
@@ -73,7 +74,7 @@ export const SERVICES = [
     kicker: "Paarsitzung in Mülheim",
     heroTitle: "Gemeinsam stiller werden, ohne etwas klären zu müssen.",
     heroText: "Die Paarsitzung schenkt euch bewusst Zeit fern von Terminen, Organisation und Alltag. Ihr erlebt die Klangmeditation gemeinsam – und trotzdem darf jede Person ganz bei sich sein.",
-    audience: "Für Paare, die sich eine gemeinsame Ruhezeit wünschen – als bewusste Auszeit und nicht als Therapie oder Ersatz für Beratung.",
+    audience: "Für euch, wenn ihr euch gemeinsam eine Pause vom Organisieren, Funktionieren und Alltagslärm schenken möchtet. Ihr müsst nichts klären – ihr dürft einfach zusammen da sein. Die Sitzung ist eine Auszeit und keine Paartherapie.",
     details: [
       ["Gemeinsamer Rahmen", "Beide Personen erleben dieselbe Klangreise in einer ruhigen, geschützten Atmosphäre."],
       ["Kein Gesprächszwang", "Ihr müsst nichts besprechen, lösen oder leisten. Im Mittelpunkt steht einfach eure gemeinsame Auszeit."],
@@ -100,11 +101,11 @@ export const SERVICES = [
     kicker: "Pränatale Klangmeditation",
     heroTitle: "Eine ruhige Klangzeit für dich – ab dem zweiten Trimester.",
     heroText: "Die pränatale Klangmeditation schenkt dir ab dem zweiten Trimester eine besonders behutsame Auszeit. Wir stimmen Lagerung, Lautstärke und Ablauf so ab, dass du dich wohl und sicher fühlen kannst. Im ersten Trimester biete ich diese Klangmeditation nicht an.",
-    audience: "Für Schwangere ab dem zweiten Trimester, die sich eine bewusst ruhige Pause wünschen. Bei Unsicherheiten oder gesundheitlichen Besonderheiten sollte vorher ärztlicher Rat eingeholt werden.",
+    audience: "Für dich ab dem zweiten Trimester, wenn du dir in der Schwangerschaft einen besonders behutsamen Moment nur für dich und dein Baby wünschst. Bei gesundheitlichen Besonderheiten oder Unsicherheiten kläre die Teilnahme bitte vorher ärztlich ab.",
     details: [
       ["Ab dem 2. Trimester", "Die Klangmeditation ist ab dem zweiten Trimester möglich; im ersten Schwangerschaftsdrittel biete ich sie nicht an."],
       ["Behutsame Lagerung", "Die Position wird so gewählt, dass du bequem liegen oder ruhen kannst und dich sicher fühlst."],
-      ["Auch nach Absprache vor Ort", "Wenn ein Studiobesuch nicht gut möglich ist, kann ein Hausbesuch persönlich besprochen werden."],
+      ["Auch bei dir zu Hause", "Nach persönlicher Absprache komme ich für dieses Angebot auch zu dir. Zum Sitzungspreis kommen Fahrtkosten hinzu, die wir je nach Entfernung vorher transparent besprechen."],
     ],
     faq: [
       ["Ab wann ist die Sitzung möglich?", "Die pränatale Klangmeditation ist ab dem 2. Trimester möglich."],
@@ -127,7 +128,7 @@ export const SERVICES = [
     kicker: "Mutter & Kind",
     heroTitle: "Gemeinsam durchatmen, ohne dass dein Kind „funktionieren“ muss.",
     heroText: "Die Mutter-Kind-Sitzung darf genauso lebendig sein, wie ihr sie braucht. Dein Kind darf sich bewegen, Geräusche machen, Nähe suchen oder eine Pause brauchen. Es gibt kein „richtiges“ Verhalten – wir schauen gemeinsam, was sich für euch gut anfühlt.",
-    audience: "Für Mütter und Kinder, die gemeinsam einen ruhigen Moment erleben möchten – besonders dann, wenn klassische stille Formate im Alltag wenig realistisch sind.",
+    audience: "Für euch als Mutter und Kind, wenn ihr gemeinsam durchatmen möchtet – auch dann, wenn still liegen, leise sein oder lange konzentriert bleiben gerade gar nicht zu eurem Alltag passt.",
     details: [
       ["Bewertungsfreier Rahmen", "Unruhe oder Bewegung stören nicht. Wir passen die Sitzung an das an, was an diesem Tag für euch gut möglich ist."],
       ["Gemeinsame Nähe", "Im Mittelpunkt steht eine ruhige gemeinsame Erfahrung, nicht das Erreichen eines bestimmten Zustands."],
@@ -154,15 +155,15 @@ export const SERVICES = [
     kicker: "Individuell angepasst",
     heroTitle: "Ein Rahmen, der sich an den Menschen anpasst – nicht andersherum.",
     heroText: "Meine langjährige Arbeit als Heilerziehungspflegerin prägt dieses Angebot besonders. Tempo, Lautstärke, Position und Ablauf richten sich nach dem Menschen vor mir. Bewegung, Geräusche oder Pausen dürfen ganz selbstverständlich dazugehören.",
-    audience: "Für Kinder und Erwachsene mit Behinderung oder besonderen Bedürfnissen, unter anderem bei Autismus, ADHS, Lernschwierigkeiten oder Mehrfachbehinderung. Dabei geht es um Entspannung und Wohlbefinden, nicht um eine therapeutische Behandlung.",
+    audience: "Für Kinder und Erwachsene mit Behinderung oder besonderen Bedürfnissen, unter anderem bei Autismus, ADHS, Lernschwierigkeiten oder Mehrfachbehinderung. Du musst dich keinem festen Ablauf anpassen – ich passe den Rahmen an den Menschen an. Im Mittelpunkt stehen Ruhe und Wohlbefinden, nicht Therapie.",
     details: [
       ["Individuelles Tempo", "Die Sitzung kann ruhiger, kürzer, bewegter oder mit mehr Pausen gestaltet werden – je nachdem, was gerade passt."],
       ["Vertraute Begleitung", "Begleitpersonen können nach vorheriger Absprache in den Rahmen einbezogen werden."],
-      ["Studio oder Hausbesuch", "Wenn ein Besuch im Studio nicht gut möglich ist, kann die Klangmeditation nach Absprache zu Hause stattfinden."],
+      ["Studio oder Hausbesuch", "Wenn du die vertraute Umgebung bevorzugst, kann die Klangmeditation nach Absprache auch bei dir zu Hause stattfinden. Für die Anfahrt kommen Fahrtkosten hinzu."],
     ],
     faq: [
       ["Muss die Person still liegen?", "Nein. Bewegung oder Geräusche sind kein Problem. Der Ablauf wird individuell angepasst."],
-      ["Sind Hausbesuche möglich?", "Ja, nach persönlicher Absprache kann dieses Angebot auch als Hausbesuch stattfinden."],
+      ["Sind Hausbesuche möglich?", "Ja. Nach persönlicher Absprache komme ich auch zu dir nach Hause. Zum Sitzungspreis kommen Fahrtkosten für Anfahrt und Benzin hinzu; die genaue Höhe besprechen wir vorher."],
       ["Was kostet die Sitzung?", "Eine Sitzung von 30–45 Minuten kostet 40 €. Zusätzlich gibt es 3er- und 5er-Karten."],
     ],
   },
@@ -181,14 +182,14 @@ export const SERVICES = [
     kicker: "Senioren & Pflege",
     heroTitle: "Ruhige Begleitung dort, wo vertraute Umgebung besonders wichtig ist.",
     heroText: "Für Senioren und Menschen mit Demenz kann die Klangbegleitung direkt in der vertrauten Einrichtung stattfinden. Wir richten uns nach Tagesform, Aufmerksamkeit und Wohlbefinden – ohne Druck und ohne Erwartung, dass etwas Bestimmtes passieren muss.",
-    audience: "Für Senioren, Menschen mit Demenz und Pflegeeinrichtungen, die sich eine ruhige Begleitung direkt vor Ort wünschen. Wenn ein Gruppenangebot interessant ist, können wir gern persönlich darüber sprechen; die angegebenen Preise gelten für Einzelbegleitungen.",
+    audience: "Für Senioren und Menschen mit Demenz, denen eine vertraute Umgebung guttut, sowie für Angehörige und Pflegeeinrichtungen, die sich eine ruhige, persönliche Begleitung vor Ort wünschen. Über Gruppenangebote sprechen wir gern persönlich; die genannten Preise gelten für Einzelbegleitungen.",
     details: [
       ["Direkt in der Einrichtung", "Das Angebot kann nach Abstimmung vor Ort in Senioren- und Pflegeeinrichtungen stattfinden."],
       ["An die Tagesform angepasst", "Dauer, Nähe zu den Instrumenten und Lautstärke werden situativ gewählt."],
       ["Persönliche Einzelbegleitung", "Für eine persönliche Einzelbegleitung planen wir 30–45 Minuten ein."],
     ],
     faq: [
-      ["Kommt Teodora in die Einrichtung?", "Ja. Ich komme nach Absprache direkt in Senioren- und Pflegeeinrichtungen."],
+      ["Kommst du auch in die Einrichtung?", "Ja. Nach Absprache komme ich direkt in Senioren- und Pflegeeinrichtungen."],
       ["Ist das auch bei Demenz möglich?", "Ja. Die Klangbegleitung kann auch für Menschen mit Demenz individuell und behutsam gestaltet werden."],
       ["Was kostet die Einzelbegleitung?", "Eine Einzelbegleitung von 30–45 Minuten kostet 50 €. Außerdem gibt es 3er- und 5er-Karten."],
     ],
@@ -208,7 +209,7 @@ export const SERVICES = [
     kicker: "Hospiz & Palliativbereich",
     heroTitle: "Eine leise Begleitung, wenn Worte nicht im Mittelpunkt stehen müssen.",
     heroText: "In der letzten Lebensphase darf Begleitung besonders leise und behutsam sein. Die Klangbegleitung findet vor Ort statt und wird eng mit Angehörigen und Pflegepersonal abgestimmt.",
-    audience: "Für Menschen im Hospiz- oder Palliativbereich, wenn eine ruhige, persönliche Klangbegleitung gewünscht ist und sie gemeinsam mit dem betreuenden Umfeld gut abgestimmt werden kann.",
+    audience: "Für Menschen im Hospiz- oder Palliativbereich, wenn eine leise, würdevolle Begleitung gewünscht ist. Alles wird behutsam auf die aktuelle Situation abgestimmt – gemeinsam mit Angehörigen und Pflegepersonal.",
     details: [
       ["Würdevoller Rahmen", "Die Person und ihre aktuelle Situation geben Tempo, Nähe und Dauer der Begleitung vor."],
       ["Vor Ort", "Ich komme für die Klangbegleitung direkt in die jeweilige Einrichtung oder an den passenden Ort."],
@@ -272,7 +273,7 @@ export function getServiceById(id) {
 
 export const PROCESS = [
   { no: "01", title: "Ankommen & Vorgespräch", short: "Erst einmal ankommen.", text: "Wir nehmen uns kurz Zeit füreinander: Wie geht es dir heute und was wünschst du dir für diese Stunde?" },
-  { no: "02", title: "Sanftes Einstimmen", short: "Vom Alltag in den Raum.", text: "Eine kurze Atemübung oder sanftes Abklopfen dient als Übergang, damit du in deinem Tempo im Raum ankommen kannst." },
+  { no: "02", title: "Sanftes Einstimmen", short: "Atemübung & Meridiane.", text: "Eine kurze Atemübung oder das sanfte Abklopfen der Meridiane – also der in der traditionellen Lehre beschriebenen Energiebahnen im Körper – hilft dir dabei, in deinem Tempo aus dem Alltag im Raum anzukommen." },
   { no: "03", title: "Das Klangbad", short: "Kristall trifft Bronze.", text: "Du liegst warm und bequem. Kristall- und tibetische Klangschalen füllen den Raum; auf Wunsch können positive Affirmationen die Klangreise begleiten." },
   { no: "04", title: "Nachspüren", short: "Stille gehört dazu.", text: "Nach den letzten Klängen bleibt bewusst Zeit, um die Erfahrung in Ruhe nachklingen zu lassen. Nichts muss getan oder erklärt werden." },
   { no: "05", title: "Ausleitung & Abschluss", short: "Sanft zurückkommen.", text: "Zarte Koshi-Klänge und Worte begleiten dich zurück. Danach gibt es Wasser und – wenn du möchtest – ein kurzes Nachgespräch." },
@@ -296,6 +297,7 @@ export const REVIEWS = [
 ];
 
 export const FAQS = [
+  { category: "Termin", q: "Wann sind Klangsitzungen und Terminvereinbarungen möglich?", a: "Montag bis Samstag jeweils von 15:00 bis 19:00 Uhr. Tagsüber arbeite ich in Vollzeit als Heilerziehungspflegerin mit Menschen mit Behinderung; deshalb liegt mein Zeitfenster für Klangsitzungen und persönliche Terminabsprachen am Nachmittag und frühen Abend." },
   { category: "Vorbereitung", q: "Was muss ich zu meiner Sitzung mitbringen?", a: "Ein großes Handtuch als Unterlage für die Matte reicht aus. Decken, Kissen und eine ruhige Atmosphäre sind bereits vorhanden." },
   { category: "Vorbereitung", q: "Was soll ich anziehen?", a: "Am besten bequeme, gemütliche und eher warme Kleidung, in der nichts einengt. Warme Socken sind ebenfalls sinnvoll." },
   { category: "Ablauf", q: "Wie läuft eine Klangsitzung ab?", a: "Nach einem kurzen Vorgespräch und einer sanften Einstimmung folgt das Klangbad. Danach bleibt Zeit zum Nachspüren und für einen ruhigen Abschluss." },
@@ -304,7 +306,7 @@ export const FAQS = [
   { category: "Besondere Angebote", q: "Ab wann ist Klangmeditation in der Schwangerschaft vorgesehen?", a: "Die Klangmeditation ist ab dem 2. Trimester möglich. Im ersten Trimester biete ich keine Klangbäder an; wenn du unsicher bist, sprich bitte vorher mit deiner Ärztin oder deinem Arzt." },
   { category: "Besondere Angebote", q: "Wie laufen Sitzungen für Menschen mit Behinderung ab?", a: "Tempo, Lautstärke und Ablauf werden individuell angepasst. Bewegungen oder Geräusche während der Sitzung sind vollkommen in Ordnung." },
   { category: "Besondere Angebote", q: "Darf mein Kind bei einer Mutter-Kind-Sitzung unruhig sein?", a: "Ja. Es gibt kein falsches Verhalten. Wenn dein Kind aufstehen, Pausen brauchen oder die Schalen vorsichtig kennenlernen möchte, wird der Ablauf entsprechend angepasst." },
-  { category: "Vor Ort", q: "Sind Hausbesuche möglich?", a: "Ja. Nach persönlicher Absprache sind Hausbesuche sowie Klangbegleitungen in Senioren-, Pflege- und Hospizeinrichtungen möglich." },
+  { category: "Vor Ort", q: "Sind Hausbesuche möglich?", a: "Ja. Nach persönlicher Absprache komme ich für ausgewählte Angebote auch zu dir nach Hause sowie in Senioren-, Pflege- und Hospizeinrichtungen. Für die Anfahrt berechne ich zusätzlich Fahrtkosten, da je nach Entfernung Benzin- und Wegeaufwand entstehen. Die Höhe besprechen wir immer vor dem Termin transparent miteinander." },
   { category: "Vor Ort", q: "Wie funktioniert Klangbegleitung in Einrichtungen oder im Hospiz?", a: "Die Klangbegleitung findet direkt vor Ort statt und richtet sich nach der aktuellen Situation. Im Hospiz stimmen wir alles eng mit Angehörigen und Pflegepersonal ab." },
   { category: "Sicherheit", q: "Was ist bei einem Hörgerät zu beachten?", a: "Ein Hörgerät kann je nach Empfindlichkeit und Wohlbefinden getragen oder herausgenommen werden. Die Lautstärke wird individuell angepasst; bei Tinnitus oder sehr empfindlichem Gehör ist besondere Vorsicht sinnvoll." },
 ];

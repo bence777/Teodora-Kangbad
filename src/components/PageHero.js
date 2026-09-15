@@ -7,7 +7,7 @@ export default function PageHero({ kicker, title, text, image, imageAlt, tone = 
   return (
     <Box pt={{ base: 4, md: 6 }}>
       <Container maxW="1400px" px={{ base: 3, md: 5 }}>
-        <Box bg={dark ? C.ink : C.paper} color={dark ? "white" : C.ink} rounded={{ base: "26px", md: "36px" }} overflow="hidden" border={dark ? "0" : "1px solid rgba(17,21,18,.06)"}>
+        <Box bg={dark ? C.ink : C.paper} color={dark ? "white" : C.ink} rounded={{ base: "26px", md: "36px" }} overflow="hidden" border={dark ? "0" : "1px solid rgba(182,147,86,.15)"}>
           <Grid templateColumns={{ base: "1fr", lg: image ? "1.02fr .98fr" : "1fr" }}>
             <Flex direction="column" justify="space-between" p={{ base: 6, md: 8, lg: 9 }} minH={{ lg: image ? "560px" : "400px" }}>
               <Box>

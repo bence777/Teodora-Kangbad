@@ -1,9 +1,9 @@
 :root {
-  --bg: #f4f6f5;
-  --ink: #111512;
-  --muted: #66706a;
-  --line: #d9dfdb;
-  --moss: #56675d;
+  --bg: #f7f2e8;
+  --ink: #30483a;
+  --muted: #6e746a;
+  --line: #ddd4c3;
+  --moss: #617968;
   --paper: #ffffff;
 }
 
@@ -20,7 +20,7 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 button, a { -webkit-tap-highlight-color: transparent; }
-::selection { background: #cfd8d3; color: #111512; }
+::selection { background: #e8d7b7; color: #30483a; }
 
 .skip-link {
   position: fixed;
@@ -30,14 +30,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transform: translateY(-150%);
   padding: 10px 14px;
   border-radius: 12px;
-  background: #111512;
+  background: #30483a;
   color: white;
   font-size: 13px;
   font-weight: 700;
 }
 .skip-link:focus { transform: translateY(0); }
 
-:focus-visible { outline: 2px solid #111512; outline-offset: 3px; }
+:focus-visible { outline: 2px solid #30483a; outline-offset: 3px; }
 
 .sound-rings {
   position: relative;
@@ -54,14 +54,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
   position: absolute;
   inset: 50%;
   transform: translate(-50%, -50%);
-  border: 1px solid rgba(17, 21, 18, .18);
+  border: 1px solid rgba(182, 147, 86, .28);
   border-radius: 50%;
 }
 .sound-rings::before { width: 94%; height: 94%; }
 .sound-rings::after { width: 74%; height: 74%; }
 .sound-rings > span { width: 54%; height: 54%; }
 .sound-rings > i { width: 34%; height: 34%; }
-.sound-rings > b { width: 14%; height: 14%; background: #111512; border: 0; }
+.sound-rings > b { width: 14%; height: 14%; background: #30483a; border: 0; }
 
 .session-track {
   position: relative;
@@ -79,4 +79,51 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+}
+
+@keyframes welcomeFadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.welcome-kicker { animation: welcomeFadeUp .7s cubic-bezier(.22,.8,.24,1) both; }
+.welcome-word { animation: welcomeFadeUp .9s .08s cubic-bezier(.22,.8,.24,1) both; }
+.welcome-copy { animation: welcomeFadeUp .9s .18s cubic-bezier(.22,.8,.24,1) both; }
+
+@media (min-width: 62em) {
+  .wave-accordion {
+    display: flex;
+    gap: 8px;
+    min-height: 330px;
+  }
+  .brain-wave-card {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    transition: flex .42s cubic-bezier(.22,.8,.24,1), background-color .25s ease, border-color .25s ease;
+  }
+  .brain-wave-card:hover,
+  .brain-wave-card:focus-within {
+    flex: 3.4 1 0;
+  }
+  .brain-wave-copy {
+    opacity: 0;
+    max-height: 0;
+    transform: translateY(10px);
+    transition: opacity .22s ease .08s, transform .3s ease .06s, max-height .32s ease;
+    overflow: hidden;
+  }
+  .brain-wave-card:hover .brain-wave-copy,
+  .brain-wave-card:focus-within .brain-wave-copy {
+    opacity: 1;
+    max-height: 180px;
+    transform: translateY(0);
+  }
+  .brain-wave-plus {
+    transition: transform .3s ease;
+  }
+  .brain-wave-card:hover .brain-wave-plus,
+  .brain-wave-card:focus-within .brain-wave-plus {
+    transform: rotate(45deg);
+  }
 }

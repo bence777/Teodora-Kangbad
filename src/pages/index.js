@@ -9,7 +9,7 @@ import { localBusinessSchema } from "../lib/seo";
 const moments = {
   ruhe: { label: "Ruhe", title: "Mein Kopf läuft noch weiter.", text: "Du musst ihn nicht abschalten. Du darfst erst einmal nur liegen, hören und merken, dass gerade nichts von dir verlangt wird." },
   gemeinsam: { label: "Gemeinsam", title: "Wir brauchen Zeit ohne To-do-Liste.", text: "Für Paare oder Mutter und Kind kann eine gemeinsame Klangzeit ein bewusst unverplanter Moment sein – ohne Programm und ohne Leistung." },
-  ort: { label: "Vor Ort", title: "Ich kann nicht gut ins Studio kommen.", text: "Nach persönlicher Absprache komme ich für ausgewählte Angebote auch zu dir nach Hause oder in Pflege- und Hospizeinrichtungen." },
+  ort: { label: "Vor Ort", title: "Ich kann nicht gut ins Studio kommen.", text: "Nach persönlicher Absprache komme ich für ausgewählte Angebote auch zu dir nach Hause oder in Pflege- und Hospizeinrichtungen. Für die Anfahrt kommen Fahrtkosten hinzu, die wir je nach Entfernung vorab transparent besprechen." },
 };
 
 const businessSchema = localBusinessSchema();
@@ -20,6 +20,95 @@ export default function Home() {
     <>
       <Seo title="Klangmeditation in Mülheim an der Ruhr" description="Persönliche Klangmeditation mit Kristall- und tibetischen Klangschalen in Mülheim an der Ruhr. Ein ruhiger, geschützter Rahmen ohne Leistungsdruck." path="/" schema={businessSchema} />
       <SiteShell>
+        <Box pt={{ base: 4, md: 6 }}>
+          <Container maxW="1400px" px={{ base: 3, md: 5 }}>
+            <Box
+              className="welcome-stage"
+              position="relative"
+              overflow="hidden"
+              rounded={{ base: "26px", md: "36px" }}
+              bg={C.paper}
+              border="1px solid"
+              borderColor="rgba(182,147,86,.16)"
+              px={{ base: 6, md: 9, lg: 12 }}
+              py={{ base: 10, md: 12, lg: 14 }}
+            >
+              <Grid
+                position="relative"
+                zIndex="1"
+                templateColumns={{ base: "1fr", md: "190px 1fr" }}
+                gap={{ base: 8, md: 12 }}
+                alignItems="center"
+              >
+                <Box>
+                  <Flex align="center" gap={3}>
+                    <Box w="28px" h="1px" bg={C.gold} />
+                    <Text
+                      className="welcome-kicker"
+                      color={C.gold}
+                      fontSize="10px"
+                      fontWeight="800"
+                      letterSpacing=".18em"
+                      textTransform="uppercase"
+                    >
+                      Bei Teodora
+                    </Text>
+                  </Flex>
+                  <Text mt={4} color={C.muted} fontSize="12px" lineHeight="1.7" maxW="170px">
+                    Dein ruhiger Ort in Mülheim an der Ruhr.
+                  </Text>
+                </Box>
+
+                <Box maxW="820px">
+                  <Heading
+                    className="welcome-word"
+                    fontSize={{ base: "38px", sm: "43px", md: "48px", lg: "54px" }}
+                    lineHeight="1"
+                    letterSpacing="-.05em"
+                    fontWeight="560"
+                    color={C.ink}
+                  >
+                    Willkommen.
+                  </Heading>
+                  <Text
+                    className="welcome-copy"
+                    mt={{ base: 4, md: 5 }}
+                    color={C.muted}
+                    fontSize={{ base: "15px", md: "17px" }}
+                    lineHeight="1.75"
+                    maxW="660px"
+                  >
+                    Schön, dass du da bist. Hier beginnt ein Ort, an dem du für einen Moment nichts leisten musst – nur ankommen, durchatmen und den Alltag etwas leiser werden lassen.
+                  </Text>
+                </Box>
+              </Grid>
+
+              <Box
+                position="absolute"
+                right={{ base: "-75px", md: "-35px" }}
+                top={{ base: "-95px", md: "-120px" }}
+                width={{ base: "220px", md: "320px" }}
+                height={{ base: "220px", md: "320px" }}
+                rounded="50%"
+                border="1px solid"
+                borderColor="rgba(182,147,86,.14)"
+                pointerEvents="none"
+              />
+              <Box
+                position="absolute"
+                right={{ base: "-25px", md: "35px" }}
+                bottom={{ base: "-120px", md: "-165px" }}
+                width={{ base: "190px", md: "280px" }}
+                height={{ base: "190px", md: "280px" }}
+                rounded="50%"
+                border="1px solid"
+                borderColor="rgba(97,121,104,.12)"
+                pointerEvents="none"
+              />
+            </Box>
+          </Container>
+        </Box>
+
         <Box pt={{ base: 4, md: 6 }}>
           <Container maxW="1400px" px={{ base: 3, md: 5 }}>
             <Box bg={C.ink} color="white" rounded={{ base: "26px", md: "38px" }} overflow="hidden">
@@ -36,7 +125,7 @@ export default function Home() {
                     <Flex mt={7} gap={3} wrap="wrap"><Action href={SITE.phoneHref} light>Termin vereinbaren</Action><Action href="/klangmeditation" light secondary>Klangmeditation kennenlernen</Action></Flex>
                     <Grid mt={9} pt={6} borderTop="1px solid rgba(255,255,255,.14)" templateColumns={{ base: "1fr 1fr", md: "repeat(3,1fr)" }} gap={6}>
                       <Box><Kicker light>Studio</Kicker><Text mt={2} fontSize="13px" lineHeight="1.55">Thomasstraße 25<br/>45473 Mülheim</Text></Box>
-                      <Box><Kicker light>Erreichbar</Kicker><Text mt={2} fontSize="13px" lineHeight="1.55">Montag–Samstag<br/>15:00–19:00 Uhr</Text></Box>
+                      <Box><Kicker light>Sitzungen & Termine</Kicker><Text mt={2} fontSize="13px" lineHeight="1.55">Montag–Samstag<br/>15:00–19:00 Uhr</Text></Box>
                       <Box gridColumn={{ base: "1 / -1", md: "auto" }}><Kicker light>Termin</Kicker><Text mt={2} fontSize="13px" lineHeight="1.55">Am liebsten persönlich<br/>per Telefon</Text></Box>
                     </Grid>
                   </Box>
@@ -49,13 +138,13 @@ export default function Home() {
 
         <Section kicker="Die Idee dahinter" title="Ruhe ist hier keine Aufgabe, die du auch noch erledigen musst." intro="Klangmeditation darf sich leicht anfühlen: Du musst nichts beweisen, nichts richtig machen und auch nicht schon entspannt ankommen.">
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={7} maxW="900px">
-            <Text color="#303833" fontSize="16px" lineHeight="1.8">Du machst es dir bequem, schließt die Augen und darfst einfach wahrnehmen. Du musst weder meditieren können noch versuchen, einen bestimmten Zustand zu erzwingen.</Text>
+            <Text color="#3E5848" fontSize="16px" lineHeight="1.8">Du machst es dir bequem, schließt die Augen und darfst einfach wahrnehmen. Du musst weder meditieren können noch versuchen, einen bestimmten Zustand zu erzwingen.</Text>
             <Text color={C.muted} fontSize="15px" lineHeight="1.8">Jede Sitzung orientiert sich an deiner Tagesform. Kristall- und tibetische Klangschalen schaffen dabei einen ruhigen Rahmen, der durch Atem, Stille und einen behutsamen Abschluss ergänzt wird.</Text>
           </Grid>
         </Section>
 
         <Container maxW="1400px" px={{ base: 3, md: 5 }}>
-          <Box bg={C.paper} rounded={{ base: "26px", md: "34px" }} p={{ base: 6, md: 8 }} border="1px solid rgba(17,21,18,.06)">
+          <Box bg={C.paper} rounded={{ base: "26px", md: "34px" }} p={{ base: 6, md: 8 }} border="1px solid rgba(182,147,86,.15)">
             <Grid templateColumns={{ base: "1fr", lg: "270px 1fr" }} gap={{ base: 7, lg: 12 }}>
               <Box><Kicker>Was passt heute?</Kicker><Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Kein Quiz und kein Diagnose-Tool. Nur ein kleiner Einstieg, der dir zeigt, welche Form des Angebots gerade näher liegen könnte.</Text></Box>
               <Box>
@@ -70,20 +159,20 @@ export default function Home() {
 
         <Box py={{ base: 4, md: 6 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: "1.2fr .8fr" }} gap={4}>
           <Photo src={IMAGES.bowls} alt="Traditionelle Klangschalen" height={{ base: "390px", md: "530px" }} />
-          <Flex bg={C.mist} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" minH={{ base: "350px", md: "530px" }}><Kicker>Kristall & Bronze</Kicker><Box><Heading fontSize={{ base: "30px", md: "40px" }} lineHeight="1.03" letterSpacing="-.045em" fontWeight="560">Zwei Klangwelten, die bewusst verschieden bleiben.</Heading><Text mt={5} color="#526058" fontSize="14px" lineHeight="1.8">Kristallschalen bringen klare, helle Töne in den Raum, tibetische Klangschalen klingen tiefer und obertonreicher. In meinen Sitzungen dürfen sich beide Klangwelten ganz natürlich ergänzen.</Text><Action href="/klangmeditation" secondary mt={6}>Mehr zu den Schalen</Action></Box></Flex>
+          <Flex bg={C.mist} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" minH={{ base: "350px", md: "530px" }}><Kicker>Meine Klangschalen · Kristall & Bronze</Kicker><Box><Heading fontSize={{ base: "30px", md: "40px" }} lineHeight="1.03" letterSpacing="-.045em" fontWeight="560">Zwei wunderschöne Klangwelten, jede mit ihrem eigenen Charakter.</Heading><Text mt={5} color="#5E7063" fontSize="14px" lineHeight="1.8">Ich liebe die helle, fast schwebende Klarheit meiner Kristallklangschalen genauso wie die warme Tiefe und die reichen Obertöne meiner handgefertigten tibetischen Klangschalen. Zusammen sind sie für mich das Herzstück jeder Klangmeditation.</Text><Text mt={4} color="#6A766D" fontSize="12px" lineHeight="1.7">Diese Beschreibung bezieht sich auf Klangcharakter und persönliches Erleben. Meine Klangmeditation ist keine medizinische Behandlung und ersetzt keine solche.</Text><Action href="/klangmeditation" secondary mt={6}>Meine Klangschalen kennenlernen</Action></Box></Flex>
         </Grid></Container></Box>
 
         <Section kicker="Angebote" title="Nicht jeder Mensch braucht denselben Rahmen." intro="Im Studio, gemeinsam oder nach Absprache vor Ort – die Form darf zur Situation passen.">
-          <Box>{OFFERS.slice(0,5).map((item, index) => <Grid key={item.id} templateColumns={{ base: "46px 1fr", md: "54px minmax(210px,.8fr) 1fr" }} gap={{ base: 3, md: 6 }} py={5} borderTop={index === 0 ? "1px solid" : "0"} borderBottom="1px solid" borderColor={C.line} alignItems="start"><Text pt="4px" color="#919A95" fontSize="11px" fontWeight="700">0{index+1}</Text><Box><Heading fontSize="19px" letterSpacing="-.025em" fontWeight="650">{item.cardTitle}</Heading><Text mt={1} color={C.moss} fontSize="11px" fontWeight="760">{item.eyebrow}</Text></Box><Text gridColumn={{ base: "2", md: "3" }} color={C.muted} fontSize="14px" lineHeight="1.7" maxW="570px">{item.short}</Text><Box gridColumn={{ base: "2", md: "3" }} mt={3}><Box as="a" href={`/klangmeditation/${item.slug}`} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Details & Preise</Box></Box></Grid>)}</Box>
+          <Box>{OFFERS.slice(0,5).map((item, index) => <Grid key={item.id} templateColumns={{ base: "46px 1fr", md: "54px minmax(210px,.8fr) 1fr" }} gap={{ base: 3, md: 6 }} py={5} borderTop={index === 0 ? "1px solid" : "0"} borderBottom="1px solid" borderColor={C.line} alignItems="start"><Text pt="4px" color="#A48F6B" fontSize="11px" fontWeight="700">0{index+1}</Text><Box><Heading fontSize="19px" letterSpacing="-.025em" fontWeight="650">{item.cardTitle}</Heading><Text mt={1} color={C.moss} fontSize="11px" fontWeight="760">{item.eyebrow}</Text></Box><Text gridColumn={{ base: "2", md: "3" }} color={C.muted} fontSize="14px" lineHeight="1.7" maxW="570px">{item.short}</Text><Box gridColumn={{ base: "2", md: "3" }} mt={3}><Box as="a" href={`/klangmeditation/${item.slug}`} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Details & Preise</Box></Box></Grid>)}</Box>
           <Flex mt={7} gap={3} wrap="wrap"><Action href="/angebote" secondary>Alle Angebote ansehen</Action><Action href="/preise" secondary>Preise ansehen</Action></Flex>
         </Section>
 
         <Container maxW="1400px" px={{ base: 3, md: 5 }}><Box bg={C.mossDark} color="white" rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }}><Grid templateColumns={{ base: "1fr", lg: "270px 1fr" }} gap={{ base: 7, lg: 12 }}><Box><Kicker light>So läuft es ab</Kicker><Heading mt={5} fontSize={{ base: "31px", md: "39px" }} lineHeight="1.02" letterSpacing="-.045em" fontWeight="560">Von Ankommen bis Nachspüren.</Heading></Box><Box>{PROCESS.map((step,index)=><Grid key={step.no} templateColumns={{ base: "44px 1fr", md: "52px 190px 1fr" }} gap={{ base:3, md:6 }} py={5} borderTop={index===0?"1px solid rgba(255,255,255,.18)":"0"} borderBottom="1px solid rgba(255,255,255,.18)"><Text color="rgba(255,255,255,.45)" fontSize="11px" fontWeight="700">{step.no}</Text><Text fontWeight="700" fontSize="15px">{step.title}</Text><Text gridColumn={{base:"2",md:"3"}} color="rgba(255,255,255,.65)" fontSize="13px" lineHeight="1.7">{step.short}</Text></Grid>)}</Box></Grid></Box></Container>
 
-        <Box py={{ base: 14, md: 20 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: ".9fr 1.1fr" }} gap={4}><Photo src={IMAGES.studio} alt="Ruhige Studioatmosphäre" height={{ base:"390px",md:"560px" }} /><Flex bg={C.slate} rounded="32px" p={{ base:6,md:8 }} direction="column" justify="center"><Kicker>Über mich</Kicker><Display mt={5} maxW="640px">Vom Suchen zum Ankommen.</Display><Text mt={6} color="#4E5B60" fontSize="15px" lineHeight="1.8" maxW="650px">Mein Name ist Teodora Abel. Seit 15 Jahren begleite ich als Heilerziehungspflegerin Menschen mit Behinderung. Eine längere Rundreise durch Nepal vertiefte meine Beschäftigung mit Meditation, Buddhismus und traditionellen Klangschalen.</Text><Text mt={4} color="#5E696D" fontSize="15px" lineHeight="1.8" maxW="650px">Später kamen Transzendentale Meditation und eine fundierte Ausbildung im Bereich der Kristallklangschalen hinzu. Heute verbinde ich diese Erfahrungen in einem ruhigen, persönlichen Angebot.</Text><Action href="/ueber-mich" secondary mt={6} alignSelf="flex-start">Meine Geschichte</Action></Flex></Grid></Container></Box>
+        <Box py={{ base: 14, md: 20 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: ".9fr 1.1fr" }} gap={4}><Photo src={IMAGES.studio} alt="Ruhige Studioatmosphäre" height={{ base:"390px",md:"560px" }} /><Flex bg={C.slate} rounded="32px" p={{ base:6,md:8 }} direction="column" justify="center"><Kicker>Über mich</Kicker><Display mt={5} maxW="640px">Vom Suchen zum Ankommen.</Display><Text mt={6} color="#5E6C62" fontSize="15px" lineHeight="1.8" maxW="650px">Mein Name ist Teodora Abel. Seit 15 Jahren arbeite ich als Heilerziehungspflegerin mit Menschen mit Behinderung – bis heute in Vollzeit. Diese Arbeit hat mich gelehrt, wie wichtig echtes Zuhören, Empathie und ein Rahmen ohne Bewertung sind.</Text><Text mt={4} color="#6B756D" fontSize="15px" lineHeight="1.8" maxW="650px">Eine monatelange Nepal-Reise, meine tägliche Meditationspraxis und später die Ausbildung mit Kristallklangschalen haben meinen persönlichen Weg ergänzt. Heute verbinde ich diese Erfahrungen in meinem Klangstudio in Mülheim.</Text><Action href="/ueber-mich" secondary mt={6} alignSelf="flex-start">Meine Geschichte</Action></Flex></Grid></Container></Box>
 
         <Section kicker="Erfahrungen" title="Nicht jede Sitzung fühlt sich gleich an – und genau das darf so sein." intro="Manche Menschen finden schnell in tiefe Ruhe, andere brauchen etwas Zeit. Die Erfahrungen sind unterschiedlich – und genau das darf so sein.">
-          <Grid templateColumns={{ base:"1fr", md:"repeat(3,1fr)" }} gap={3}>{REVIEWS.slice(7,10).map(([quote,author])=><Box key={author} bg={C.paper} border="1px solid rgba(17,21,18,.06)" rounded="24px" p={6}><Text fontFamily='Georgia, "Times New Roman", serif' fontSize="19px" lineHeight="1.5" color="#2B322E">“{quote}”</Text><Text mt={5} color={C.muted} fontSize="11px" fontWeight="760">{author}</Text></Box>)}</Grid>
+          <Grid templateColumns={{ base:"1fr", md:"repeat(3,1fr)" }} gap={3}>{REVIEWS.slice(7,10).map(([quote,author])=><Box key={author} bg={C.paper} border="1px solid rgba(182,147,86,.15)" rounded="24px" p={6}><Text fontFamily='Georgia, "Times New Roman", serif' fontSize="19px" lineHeight="1.5" color="#3C5546">“{quote}”</Text><Text mt={5} color={C.muted} fontSize="11px" fontWeight="760">{author}</Text></Box>)}</Grid>
           <Action href="/erfahrungen" secondary mt={7}>Mehr Erfahrungen</Action>
         </Section>
 

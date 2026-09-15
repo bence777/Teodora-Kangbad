@@ -3,19 +3,22 @@ import { Box, Button, Container, Flex, Grid, Heading, Stack, Text } from "@chakr
 import { NAV, SERVICES, SITE } from "../data/site";
 
 export const C = {
-  bg: "#F4F6F5",
-  paper: "#FFFFFF",
-  ink: "#111512",
-  muted: "#66706A",
-  line: "#D9DFDB",
-  moss: "#56675D",
-  mossDark: "#36423B",
-  mist: "#DDE6E1",
-  slate: "#DCE4E7",
-  soft: "#E9EEEB",
+  bg: "#F7F2E8",
+  paper: "#FFFDF8",
+  ink: "#30483A",
+  muted: "#6E746A",
+  line: "#DDD4C3",
+  moss: "#617968",
+  mossDark: "#405D4C",
+  mist: "#E3EBE2",
+  slate: "#EFE5D4",
+  soft: "#F2EBDD",
+  gold: "#B69356",
+  goldSoft: "#E8D7B7",
+  sand: "#F4EBDD",
 };
 
-export function Kicker({ children, light = false }) {
+export function Kicker({ children, light = false, ...props }) {
   return (
     <Text
       fontSize="11px"
@@ -23,6 +26,7 @@ export function Kicker({ children, light = false }) {
       letterSpacing=".14em"
       textTransform="uppercase"
       color={light ? "rgba(255,255,255,.58)" : C.muted}
+      {...props}
     >
       {children}
     </Text>
@@ -67,7 +71,7 @@ export function Action({ href, children, light = false, secondary = false, ...pr
       _hover={{
         textDecoration: "none",
         transform: "translateY(-1px)",
-        bg: secondary ? (light ? "rgba(255,255,255,.08)" : C.paper) : light ? "#edf0ee" : C.mossDark,
+        bg: secondary ? (light ? "rgba(255,255,255,.08)" : C.paper) : light ? C.sand : C.mossDark,
         borderColor: secondary ? (light ? "rgba(255,255,255,.5)" : C.ink) : "transparent",
       }}
       {...props}
@@ -95,7 +99,7 @@ export function Photo({ src, alt, height = { base: "360px", md: "520px" }, posit
   );
 }
 
-export function Notice({ children, light = false }) {
+export function Notice({ children, light = false, ...props }) {
   return (
     <Box
       border="1px solid"
@@ -106,6 +110,7 @@ export function Notice({ children, light = false }) {
       color={light ? "rgba(255,255,255,.72)" : C.muted}
       fontSize="13px"
       lineHeight="1.7"
+      {...props}
     >
       {children}
     </Box>
@@ -122,8 +127,8 @@ function Header() {
           pointerEvents="auto"
           bg="rgba(255,255,255,.90)"
           backdropFilter="blur(20px)"
-          border="1px solid rgba(17,21,18,.08)"
-          boxShadow="0 12px 40px rgba(17,21,18,.05)"
+          border="1px solid rgba(182,147,86,.22)"
+          boxShadow="0 12px 40px rgba(48,72,58,.08)"
           rounded={{ base: "20px", md: "24px" }}
           px={{ base: 4, md: 5 }}
         >
@@ -135,7 +140,7 @@ function Header() {
 
             <Flex display={{ base: "none", xl: "flex" }} gap={6} align="center">
               {NAV.map((item) => (
-                <Box key={item.href} as="a" href={item.href} fontSize="12px" fontWeight="700" color="#3F4843" _hover={{ color: C.ink, textDecoration: "none" }}>
+                <Box key={item.href} as="a" href={item.href} fontSize="12px" fontWeight="700" color="#526557" _hover={{ color: C.ink, textDecoration: "none" }}>
                   {item.label}
                 </Box>
               ))}
@@ -282,7 +287,7 @@ function Footer() {
             </Text>
           </Box>
           <Box>
-            <Kicker light>Erreichbar</Kicker>
+            <Kicker light>Sitzungen & Termine</Kicker>
             <Text mt={2} fontSize="13px" lineHeight="1.65">{SITE.hours}</Text>
           </Box>
         </Grid>
@@ -320,7 +325,7 @@ export default function SiteShell({ children, hideMobileCta = false }) {
       <Footer />
       {!hideMobileCta && (
         <Box display={{ base: "block", md: "none" }} position="fixed" left={3} right={3} bottom={3} zIndex="60">
-          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(17,21,18,.22)">Termin vereinbaren</Box>
+          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(48,72,58,.24)">Termin vereinbaren</Box>
         </Box>
       )}
     </Box>
