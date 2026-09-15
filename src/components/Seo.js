@@ -29,7 +29,7 @@ export default function Seo({
       {canonical && <link rel="canonical" href={canonical} />}
 
       <meta property="og:type" content="website" />
-      <meta property="og:locale" content="de_DE" />
+      <meta property="og:locale" content="hu_HU" />
       <meta property="og:site_name" content={SITE.name} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />

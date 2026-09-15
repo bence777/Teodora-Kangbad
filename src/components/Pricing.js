@@ -41,9 +41,9 @@ export function PriceCards({ serviceId, compact = false }) {
 export function PriceIntro() {
   return (
     <Box>
-      <Kicker>Transparente Preise</Kicker>
+      <Kicker>Átlátható árak</Kicker>
       <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75" maxW="620px">
-        Alle Preise findest du hier transparent auf einen Blick. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Deinen Termin vereinbaren wir am liebsten persönlich.
+        Itt minden árat átláthatóan, egy helyen megtalálsz. A német UStG 19. §-a alapján nem számítok fel és nem tüntetek fel áfát. Az időpontot legszívesebben személyesen egyeztetjük.
       </Text>
     </Box>
   );

@@ -24,8 +24,8 @@ export default function ServiceLanding({ service }) {
     serviceSchema(service),
     faqSchema(service.faq),
     breadcrumbSchema([
-      { name: "Startseite", path: "/" },
-      { name: "Angebote", path: "/angebote" },
+      { name: "Főoldal", path: "/" },
+      { name: "Szolgáltatások", path: "/angebote" },
       { name: service.cardTitle, path },
     ]),
   ];
@@ -39,7 +39,7 @@ export default function ServiceLanding({ service }) {
         path={path}
         schema={schemas}
         image={IMAGE_BY_ID[service.id] || IMAGES.hero}
-        imageAlt={`${service.title} bei Teodora Abel in Mülheim an der Ruhr`}
+        imageAlt={`${service.title} Teodora Abelnél Mülheim an der Ruhrban`}
       />
       <SiteShell>
         <Box pt={{ base: 4, md: 6 }}>
@@ -49,8 +49,8 @@ export default function ServiceLanding({ service }) {
                 <Flex direction="column" justify="space-between" p={{ base: 6, md: 8, lg: 9 }} minH={{ lg: "610px" }}>
                   <Box>
                     <Breadcrumbs items={[
-                      { label: "Startseite", href: "/" },
-                      { label: "Angebote", href: "/angebote" },
+                      { label: "Főoldal", href: "/" },
+                      { label: "Szolgáltatások", href: "/angebote" },
                       { label: service.cardTitle },
                     ]} />
                     <Box mt={6}><Kicker>{service.kicker}</Kicker></Box>
@@ -59,25 +59,25 @@ export default function ServiceLanding({ service }) {
                   <Box mt={{ base: 9, lg: 12 }}>
                     <Text color={C.muted} fontSize={{ base: "15px", md: "16px" }} lineHeight="1.8" maxW="670px">{service.heroText}</Text>
                     <Flex mt={6} gap={3} wrap="wrap">
-                      <Action href={SITE.phoneHref}>Termin vereinbaren</Action>
-                      <Action href="#preise" secondary>Preise ansehen</Action>
+                      <Action href={SITE.phoneHref}>Időpont egyeztetése</Action>
+                      <Action href="#preise" secondary>Árak megtekintése</Action>
                     </Flex>
                     <Flex mt={8} gap={2} wrap="wrap">
-                      <Box px={3.5} py={2} rounded="999px" bg={C.soft} fontSize="11px" fontWeight="760">ab {service.priceFrom} €</Box>
+                      <Box px={3.5} py={2} rounded="999px" bg={C.soft} fontSize="11px" fontWeight="760">ettől: {service.priceFrom} €</Box>
                       <Box px={3.5} py={2} rounded="999px" bg={C.soft} fontSize="11px" fontWeight="760">{service.duration}</Box>
                       <Box px={3.5} py={2} rounded="999px" bg={C.soft} fontSize="11px" fontWeight="760">Mülheim an der Ruhr</Box>
                     </Flex>
                   </Box>
                 </Flex>
                 <Box p={{ base: 3, lg: 4 }} pl={{ lg: 0 }}>
-                  <Photo src={IMAGE_BY_ID[service.id] || IMAGES.hero} alt={`${service.title} in ruhiger Atmosphäre`} height={{ base: "360px", md: "500px", lg: "100%" }} rounded={{ base: "22px", md: "30px" }} priority />
+                  <Photo src={IMAGE_BY_ID[service.id] || IMAGES.hero} alt={`${service.title} nyugodt környezetben`} height={{ base: "360px", md: "500px", lg: "100%" }} rounded={{ base: "22px", md: "30px" }} priority />
                 </Box>
               </Grid>
             </Box>
           </Container>
         </Box>
 
-        <Section kicker="Für wen?" title="Damit du dich wirklich gut aufgehoben fühlst." intro={service.audience}>
+        <Section kicker="Kinek ajánlott?" title="Hogy valóban biztonságban és jó kezekben érezd magad." intro={service.audience}>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {service.details.map(([title, text], index) => (
               <Box key={title} bg={index === 1 ? C.mist : C.paper} rounded="24px" p={6} border="1px solid rgba(182,147,86,.15)">
@@ -93,14 +93,14 @@ export default function ServiceLanding({ service }) {
           <Container maxW="1240px" px={{ base: 5, md: 7 }}>
             <Grid templateColumns={{ base: "1fr", lg: "250px 1fr" }} gap={{ base: 7, lg: 13 }} alignItems="start">
               <Box>
-                <Kicker>Preise</Kicker>
-                <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Hier findest du die aktuellen Preise für dieses Angebot. Wenn du dir mehrere Auszeiten gönnen möchtest, sind auch 3er- und 5er-Karten möglich.</Text>
+                <Kicker>Árak</Kicker>
+                <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Itt találod a szolgáltatás aktuális árait. Ha több alkalmat szeretnél magadnak, 3 és 5 alkalmas bérlet is elérhető.</Text>
               </Box>
               <Box>
-                <Display>Eine Auszeit für heute – oder gleich ein bisschen mehr Zeit für dich.</Display>
+                <Display>Egy kis kikapcsolódás mára – vagy rögtön több idő önmagadra.</Display>
                 <Box mt={{ base: 7, md: 9 }}><PriceCards serviceId={service.id} /></Box>
-                {service.tags?.includes("vor-ort") && <Text mt={4} color={C.muted} fontSize="12px" lineHeight="1.7"><strong>Bei Hausbesuchen / Vor-Ort-Terminen:</strong> Zum Sitzungspreis kommen Fahrtkosten für Anfahrt und Benzin hinzu. Die genaue Höhe richtet sich nach der Entfernung und wird vorher transparent abgesprochen.</Text>}
-                <Text mt={4} color={C.muted} fontSize="11px" lineHeight="1.7">Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.</Text>
+                {service.tags?.includes("vor-ort") && <Text mt={4} color={C.muted} fontSize="12px" lineHeight="1.7"><strong>Házhoz látogatás / helyszíni alkalom esetén:</strong> Az alkalom díján felül utazási és üzemanyagköltség merül fel. A pontos összeg a távolságtól függ, és előre, átláthatóan egyeztetjük.</Text>}
+                <Text mt={4} color={C.muted} fontSize="11px" lineHeight="1.7">A német UStG 19. §-a alapján nem számítok fel és nem tüntetek fel áfát.</Text>
               </Box>
             </Grid>
           </Container>
@@ -109,16 +109,16 @@ export default function ServiceLanding({ service }) {
         <Container maxW="1400px" px={{ base: 3, md: 5 }}>
           <Box bg={C.ink} color="white" rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }}>
             <Grid templateColumns={{ base: "1fr", lg: "1fr .8fr" }} gap={{ base: 8, lg: 14 }} alignItems="end">
-              <Box><Kicker light>So läuft es ab</Kicker><Display light mt={5}>Persönlich, ruhig und ganz ohne komplizierten Ablauf.</Display></Box>
+              <Box><Kicker light>Így zajlik</Kicker><Display light mt={5}>Személyesen, nyugodtan és felesleges bonyolultság nélkül.</Display></Box>
               <Box>
-                <Text color="rgba(255,255,255,.67)" fontSize="14px" lineHeight="1.8">Vor dem Termin gibt es ein kurzes Vorgespräch. Danach folgt die eigentliche Klangzeit mit Kristall- und tibetischen Klangschalen, anschließend bewusstes Nachspüren und ein ruhiger Abschluss.</Text>
-                <Action href="/ablauf" light secondary mt={6}>Ablauf im Detail</Action>
+                <Text color="rgba(255,255,255,.67)" fontSize="14px" lineHeight="1.8">Az alkalom előtt röviden beszélgetünk. Ezután következik maga a hangélmény kristály- és tibeti hangtálakkal, majd tudatos lecsendesedés és nyugodt lezárás.</Text>
+                <Action href="/ablauf" light secondary mt={6}>A menet részletesen</Action>
               </Box>
             </Grid>
           </Box>
         </Container>
 
-        <Section kicker="Häufige Fragen" title={`Gut zu wissen über ${service.cardTitle}.`} compact>
+        <Section kicker="Gyakori kérdések" title={`Jó tudni erről: ${service.cardTitle}.`} compact>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {service.faq.map(([question, answer]) => (
               <Box key={question} borderTop="1px solid" borderColor={C.line} pt={5}>
@@ -129,12 +129,12 @@ export default function ServiceLanding({ service }) {
           </Grid>
         </Section>
 
-        <Section kicker="Weitere Angebote" title="Vielleicht passt ein anderer Rahmen besser." intro="Vielleicht fühlt sich ein anderes Angebot für dich noch stimmiger an. Bei allen gilt: so wenig Druck wie möglich und so viel persönliche Abstimmung wie du brauchst." compact>
+        <Section kicker="További szolgáltatások" title="Lehet, hogy egy másik keret jobban illik hozzád." intro="Lehet, hogy egy másik szolgáltatás még inkább passzol hozzád. Mindegyiknél ugyanaz az alapelv: a lehető legkevesebb nyomás és annyi személyes egyeztetés, amennyire szükséged van." compact>
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
             {related.map((item) => (
               <Flex key={item.id} bg={C.paper} rounded="22px" p={5} direction="column" justify="space-between" minH="210px" border="1px solid rgba(182,147,86,.15)">
                 <Box><Kicker>{item.eyebrow}</Kicker><Heading mt={4} fontSize="19px" fontWeight="650">{item.cardTitle}</Heading><Text mt={3} color={C.muted} fontSize="12px" lineHeight="1.7">{item.short}</Text></Box>
-                <Box as="a" href={`/klangmeditation/${item.slug}`} mt={5} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>Mehr erfahren</Box>
+                <Box as="a" href={`/klangmeditation/${item.slug}`} mt={5} fontSize="12px" fontWeight="800" _hover={{ textDecoration: "underline" }}>További részletek</Box>
               </Flex>
             ))}
           </Grid>
@@ -142,7 +142,7 @@ export default function ServiceLanding({ service }) {
 
         <Container maxW="1240px" px={{ base: 5, md: 7 }} pb={{ base: 10, md: 14 }}>
           <Notice>
-            Klangmeditation ist ein Entspannungsangebot und ersetzt keine medizinische, psychotherapeutische oder heilkundliche Behandlung. Es werden keine Diagnosen gestellt und keine Heilversprechen abgegeben. Bei gesundheitlichen Unsicherheiten bitte vorab fachlichen Rat einholen.
+            A hangmeditáció relaxációs szolgáltatás, és nem helyettesít orvosi, pszichoterápiás vagy természetgyógyászati kezelést. Nem állítok fel diagnózist, és nem teszek gyógyulásra vonatkozó ígéretet. Egészségügyi bizonytalanság esetén kérj előzetesen szakmai tanácsot.
           </Notice>
         </Container>
       </SiteShell>

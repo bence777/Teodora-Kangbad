@@ -20,8 +20,8 @@ export default function PageHero({ kicker, title, text, image, imageAlt, tone = 
                 <Text color={dark ? "rgba(255,255,255,.67)" : C.muted} fontSize={{ base: "15px", md: "16px" }} lineHeight="1.8" maxW="650px">{text}</Text>
                 {children || (
                   <Flex mt={6} gap={3} wrap="wrap">
-                    <Action href={SITE.phoneHref} light={dark}>Termin vereinbaren</Action>
-                    <Action href="/ablauf" light={dark} secondary>Ablauf ansehen</Action>
+                    <Action href={SITE.phoneHref} light={dark}>Időpont egyeztetése</Action>
+                    <Action href="/ablauf" light={dark} secondary>A menet megtekintése</Action>
                   </Flex>
                 )}
               </Box>

@@ -7,39 +7,39 @@ import { PriceCards } from "../components/Pricing";
 import { SERVICES, SITE } from "../data/site";
 import { breadcrumbSchema, localBusinessSchema } from "../lib/seo";
 
-export default function Preise() {
+export default function Árak() {
   const schemas = [
     localBusinessSchema(),
     breadcrumbSchema([
-      { name: "Startseite", path: "/" },
-      { name: "Preise", path: "/preise" },
+      { name: "Főoldal", path: "/" },
+      { name: "Árak", path: "/preise" },
     ]),
   ];
 
   return (
     <>
       <Seo
-        title="Preise für Klangmeditation in Mülheim"
-        description="Preise für Klangmeditation bei Teodora Abel in Mülheim: Einzelsitzung ab 70 €, Paarsitzung 100 €, Mutter-Kind 80 €, besondere Angebote ab 40 €."
+        title="Hangmeditáció árak Mülheimben"
+        description="A Teodora Abel által kínált mülheimi hangmeditáció árai: egyéni alkalom 70 €-tól, páros alkalom 100 €, anya–gyermek alkalom 80 €, különleges szolgáltatások 40 €-tól."
         path="/preise"
         schema={schemas}
       />
       <SiteShell>
         <PageHero
-          kicker="Preise"
-          title="Damit du vorher ganz in Ruhe weißt, was auf dich zukommt."
-          text="Hier findest du alle Preise für Klangmeditation auf einen Blick – für Einzelpersonen, Paare, Mutter & Kind, Schwangerschaft und meine Vor-Ort-Angebote. Wenn du öfter kommen möchtest, findest du auch die Preise für 3er- und 5er-Karten."
+          kicker="Árak"
+          title="Hogy már előre, nyugodtan tudd, mire számíthatsz."
+          text="Itt egy helyen megtalálod a hangmeditáció minden árát – egyéni, páros, anya–gyermek, várandósság alatti és helyszíni szolgáltatásokhoz. Ha többször szeretnél jönni, a 3 és 5 alkalmas bérletek árait is láthatod."
         >
           <Flex mt={6} gap={3} wrap="wrap">
-            <Action href={SITE.phoneHref}>Termin vereinbaren</Action>
-            <Action href="/angebote" secondary>Angebote vergleichen</Action>
+            <Action href={SITE.phoneHref}>Időpont egyeztetése</Action>
+            <Action href="/angebote" secondary>Szolgáltatások összehasonlítása</Action>
           </Flex>
         </PageHero>
 
         <Section
-          kicker="Preisliste"
-          title="Alle Sitzungen auf einen Blick."
-          intro="Alle Preise sind transparent aufgeführt, damit du vor der Terminvereinbarung in Ruhe vergleichen kannst."
+          kicker="Árlista"
+          title="Minden alkalom egy helyen."
+          intro="Minden árat átláthatóan feltüntettem, hogy az időpont-egyeztetés előtt nyugodtan össze tudd hasonlítani a lehetőségeket."
           side={false}
         >
           <Box display="grid" gap={{ base: 8, md: 10 }}>
@@ -50,7 +50,7 @@ export default function Preise() {
                     <Kicker>{service.eyebrow}</Kicker>
                     <Heading mt={4} fontSize={{ base: "25px", md: "30px" }} lineHeight="1.08" letterSpacing="-.035em" fontWeight="620">{service.cardTitle}</Heading>
                     <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">{service.short}</Text>
-                    <Action href={`/klangmeditation/${service.slug}`} secondary mt={5}>Leistung im Detail</Action>
+                    <Action href={`/klangmeditation/${service.slug}`} secondary mt={5}>Részletek</Action>
                   </Box>
                   <PriceCards serviceId={service.id} compact />
                 </Grid>
@@ -61,11 +61,11 @@ export default function Preise() {
 
         <Container maxW="1240px" px={{ base: 5, md: 7 }} pb={{ base: 10, md: 16 }}>
           <Notice>
-            Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen. Bei Hausbesuchen und anderen Vor-Ort-Terminen kommen zum Sitzungspreis Fahrtkosten für Anfahrt und Benzin hinzu. Die Höhe richtet sich nach der Entfernung und wird immer vor dem Termin transparent mit dir abgesprochen. Individuelle Gruppenanfragen besprechen wir ebenfalls persönlich.
+            A német UStG 19. §-a alapján nem számítok fel és nem tüntetek fel áfát. Házhoz látogatás és más helyszíni alkalmak esetén az alkalom díján felül utazási és üzemanyagköltség merül fel. Ennek összege a távolságtól függ, és mindig előre, átláthatóan egyeztetjük. Egyedi csoportos megkereséseket szintén személyesen beszélünk át.
           </Notice>
           <Flex mt={6} gap={3} wrap="wrap">
             <Action href={SITE.phoneHref}>{SITE.phoneDisplay}</Action>
-            <Action href="/kontakt" secondary>Kontakt & Anfahrt</Action>
+            <Action href="/kontakt" secondary>Kapcsolat és megközelítés</Action>
           </Flex>
         </Container>
       </SiteShell>

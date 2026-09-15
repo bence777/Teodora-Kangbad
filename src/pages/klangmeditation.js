@@ -9,72 +9,72 @@ import { breadcrumbSchema, localBusinessSchema } from "../lib/seo";
 
 const instruments = {
   kristall: {
-    label: "Meine Kristallschalen",
-    title: "Sieben außergewöhnlich klare Klangfarben aus Quarzkristall.",
-    intro: "Meine sieben gefrosteten Kristallklangschalen sind für mich etwas ganz Besonderes: hell, klar, fast schwebend und mit einem beeindruckend langen Nachklang. Jede Schale hat ihren eigenen Grundton – zusammen entsteht eine feine, vielschichtige Klangwelt, die meinen Sitzungen ihren unverwechselbaren Charakter gibt.",
+    label: "Kristálytálaim",
+    title: "Hét rendkívül tiszta hangszín kvarckristályból.",
+    intro: "A hét matt kristály hangtálam számomra egészen különleges: világosak, tiszták, szinte lebegőek, és lenyűgözően hosszú a lecsengésük. Mindegyik tálnak saját alaphangja van – együtt finom, sokrétegű hangvilágot alkotnak, amely különleges karaktert ad az alkalmaimnak.",
     paragraphs: [
-      "Gefrostete Kristallklangschalen werden aus hochreinem Quarzkristall hergestellt, einem natürlich vorkommenden mineralischen Rohstoff. Diese Form der Kristallklangschale verbreitete sich vor allem seit den 1980er-Jahren in den USA und wird maschinell gefertigt.",
-      "Meine sieben Schalen sind der 4. Oktave zugeordnet und auf 432 Hz gestimmt. 432 Hz wird in spirituellen Klangkonzepten häufig als besonders natürliche oder harmonische Stimmung beschrieben; ich stelle das nicht als wissenschaftlich belegte Heilfrequenz dar. Die sieben Grundtöne werden außerdem den sieben Hauptchakren zugeordnet und in dieser Tradition mit der Vorstellung verbunden, den Energiefluss ins Gleichgewicht zu begleiten. Ich verwende diese Zuordnung als Teil des ganzheitlichen Rahmens – nicht als medizinische Diagnose oder Behandlung.",
-      "Beim Anschlagen oder sanften Anreiben entstehen wunderbar klare, resonante und langanhaltende Töne mit deutlich wahrnehmbarer Schwingung. Ihr fast sphärischer Klang kann den ganzen Raum füllen und noch lange in der Stille nachschwingen. Genau diese Reinheit und Leichtigkeit liebe ich an meinen Kristallschalen – sie sind ein Herzstück meiner Klangmeditationen.",
+      "A matt kristály hangtálak nagy tisztaságú kvarckristályból készülnek, amely természetesen előforduló ásványi nyersanyag. Ez a kristály hangtál-típus főként az 1980-as évektől terjedt el az Egyesült Államokban, és gépi eljárással készül.",
+      "A hét tál a 4. oktávhoz tartozik, és 432 Hz-re van hangolva. A 432 Hz-et spirituális hangkoncepciókban gyakran különösen természetes vagy harmonikus hangolásként írják le; ezt nem tudományosan igazolt gyógyító frekvenciaként mutatom be. A hét alaphangot továbbá a hét fő csakrához társítják, és ebben a hagyományban az energiaáramlás egyensúlyának támogatásával hozzák kapcsolatba. Ezt a megfeleltetést a holisztikus keret részeként használom – nem orvosi diagnózisként vagy kezelésként.",
+      "Megütéskor vagy finom körbedörzsöléskor csodálatosan tiszta, rezonáns és hosszan kitartó hangok születnek, jól érzékelhető rezgéssel. Szinte éteri hangzásuk betöltheti az egész teret, és sokáig tovább rezeghet a csendben. Pont ezt a tisztaságot és könnyedséget szeretem a kristálytálaimban – a hangmeditációim egyik központi elemei.",
     ],
-    notes: ["7er-Set", "Quarzkristall", "4. Oktave", "432 Hz", "Chakren-Zuordnung", "klar & lang anhaltend"],
+    notes: ["7 darabos készlet", "Kvarckristály", "4. oktáv", "432 Hz", "Csakrákhoz rendelve", "tiszta és hosszan kitartó"],
   },
   tibet: {
-    label: "Meine tibetischen Schalen",
-    title: "Neun handgefertigte Klangschalen mit ganz eigenem Charakter.",
-    intro: "Meine neun traditionellen tibetischen Klangschalen aus Nepal liebe ich für ihre Tiefe, Wärme und reichen Obertöne. Jede einzelne trägt Spuren echter Handarbeit und klingt ein wenig anders – gemeinsam bilden sie den warmen, erdigen Gegenpol zu meinen hellen Kristallschalen.",
+    label: "Tibeti hangtálaim",
+    title: "Kilenc kézzel készített hangtál, mindegyik saját karakterrel.",
+    intro: "A kilenc hagyományos, Nepálból származó tibeti hangtálamat a mélységükért, melegségükért és gazdag felhangjaikért szeretem. Mindegyiken látszik a valódi kézi munka nyoma, és mind kissé másképp szól – együtt meleg, földközeli ellenpontot alkotnak a világos kristálytálaim mellett.",
     paragraphs: [
-      "Ich arbeite mit einem 9er-Set handgefertigter Klangschalen aus dem Kathmandutal in Nepal. Die traditionelle Legierung besteht nach Angaben zu meinem Set zu etwa 70 % aus Bronze; die übrigen rund 30 % setzen sich aus Zink, Nickel, Eisen, Silber und Gold zusammen.",
-      "Bei der Herstellung werden die Metalle auf etwa 1.000 °C erhitzt und miteinander verschmolzen. Nach dem Abkühlen entsteht zunächst eine Metallscheibe. Anschließend wird sie traditionell von einer Gruppe aus etwa vier bis fünf Handwerkern in einem bestimmten Rhythmus gehämmert. Dieser Prozess dauert durchschnittlich rund drei Stunden, bis aus der Scheibe Schritt für Schritt eine Schale entsteht.",
-      "Klanglich sind meine tibetischen Schalen tief, warm, obertonreich und außergewöhnlich lang tragend. Gerade die kleinen Unterschiede zwischen den handgefertigten Schalen machen ihren Charakter für mich so lebendig. Viele Menschen beschreiben die Resonanz als erdend, körperlich spürbar oder sogar „kosmisch“. Solche Beschreibungen dürfen Teil des persönlichen Erlebens sein – sie sind jedoch keine medizinischen Wirkversprechen.",
+      "Egy 9 darabos, kézzel készített hangtálkészlettel dolgozom, amely a nepáli Katmandu-völgyből származik. A készletemhez tartozó adatok szerint a hagyományos ötvözet körülbelül 70%-ban bronzból áll; a fennmaradó nagyjából 30% cinkből, nikkelből, vasból, ezüstből és aranyból tevődik össze.",
+      "A készítés során a fémeket körülbelül 1000 °C-ra hevítik és összeolvasztják. Lehűlés után először egy fémkorong jön létre. Ezt hagyományosan négy-öt kézműves kalapálja meghatározott ritmusban. A folyamat átlagosan körülbelül három órán át tart, mire a korongból lépésről lépésre tál formálódik.",
+      "Hangzásuk mély, meleg, felhangokban gazdag és kivételesen hosszan kitartó. Éppen a kézzel készített tálak közötti apró különbségek teszik számomra ennyire élővé a karakterüket. Sokan földelőnek, testileg is érzékelhetőnek vagy akár „kozmikusnak” írják le a rezonanciát. Ezek személyes élmények lehetnek, de nem jelentenek orvosi hatásígéretet.",
     ],
-    notes: ["9er-Set", "Kathmandutal · Nepal", "handgefertigt", "Bronze-Legierung", "reiche Obertöne", "tiefe Resonanz"],
+    notes: ["9 darabos készlet", "Katmandu-völgy · Nepál", "kézzel készített", "bronzötvözet", "gazdag felhangok", "mély rezonancia"],
   },
 };
 
 const experiences = [
   {
-    title: "Körper & Entspannung",
-    text: "Möglich sind ein Gefühl von tiefer körperlicher Ruhe, eine ruhigere Atmung, weichere Muskulatur sowie weniger wahrgenommene Verspannungen oder „Blockaden“. Im ursprünglichen ganzheitlichen Konzept werden außerdem Puls, Blutdruck, Atemfrequenz, Durchblutung, körpereigene Heilungsprozesse, „Entgiftung“, die Stimulation des Immunsystems sowie Vorgänge auf Ebene von Atomen, Molekülen, Zellen, Gewebe und Organen genannt. Diese Punkte sind hier ausdrücklich keine zugesicherten, wissenschaftlich garantierten oder von mir medizinisch behandelten Wirkungen.",
+    title: "Test és relaxáció",
+    text: "Lehetséges élmény a mély testi nyugalom érzése, nyugodtabb légzés, lazább izomzat, valamint a feszülések vagy „blokkok” enyhébb érzékelése. Az eredeti holisztikus szemlélet említi továbbá a pulzust, vérnyomást, légzésszámot, keringést, a test saját gyógyulási folyamatait, a „méregtelenítést”, az immunrendszer stimulálását, valamint atomok, molekulák, sejtek, szövetek és szervek szintjén zajló folyamatokat is. Ezeket itt kifejezetten nem garantált, tudományosan bizonyított vagy általam orvosilag kezelt hatásként említem.",
   },
   {
-    title: "Gefühle & innere Spannung",
-    text: "Manche Menschen erleben Klang als hilfreich, um emotionale Anspannung, Stress oder innere Unruhe bewusster wahrzunehmen und für einen Moment loszulassen. Auch Selbstvertrauen, Stimmung und der Zugang zu eigenen Gefühlen werden im ganzheitlichen Kontext häufig genannt. Wie du dich fühlst, bleibt immer individuell.",
+    title: "Érzelmek és belső feszültség",
+    text: "Vannak, akik a hangokat hasznosnak érzik abban, hogy tudatosabban észleljék az érzelmi feszültséget, stresszt vagy belső nyugtalanságot, és egy pillanatra elengedjék ezeket. A holisztikus megközelítésben gyakran szóba kerül az önbizalom, a hangulat és a saját érzésekhez való hozzáférés is. Az, hogy te mit élsz át, mindig egyéni.",
   },
   {
-    title: "Gedanken, Fokus & Schlaf",
-    text: "Eine ruhige Klangumgebung kann als Pause von Gedankenschleifen erlebt werden und subjektiv mehr Ruhe, Gelassenheit, Fokus, klare Gedanken, Wohlbefinden oder kreative Offenheit schenken. Auch Erinnerungsvermögen, Kreativität und Schlaf werden häufig als persönliche Erfahrungsbereiche beschrieben. Depressionen, Angststörungen und Schlafstörungen sind jedoch medizinische beziehungsweise psychotherapeutische Themen und werden durch meine Klangmeditation nicht behandelt.",
+    title: "Gondolatok, fókusz és alvás",
+    text: "A nyugodt hangkörnyezet megszakíthatja a visszatérő gondolatmeneteket, és szubjektíven több nyugalmat, kiegyensúlyozottságot, fókuszt, tisztább gondolatokat, jóllétet vagy kreatív nyitottságot adhat. Az emlékezetet, kreativitást és alvást is gyakran személyes tapasztalati területként említik. A depresszió, szorongásos zavarok és alvászavarok azonban orvosi, illetve pszichoterápiás témák, amelyeket a hangmeditációm nem kezel.",
   },
   {
-    title: "Energetisch & spirituell",
-    text: "Wer mit einem spirituellen Zugang kommt, kann die Klänge auch als Arbeit mit Energiefluss, Chakren, Bewusstsein, Intuition oder dem eigenen Unterbewusstsein verstehen. Begriffe wie Verbindung zur eigenen Essenz, zum Spirit oder zum Universum gehören zu dieser persönlichen spirituellen Deutung – nicht zu einer medizinischen Wirkbehauptung.",
+    title: "Energetikai és spirituális",
+    text: "Aki spirituális megközelítéssel érkezik, a hangokat az energiaáramlással, csakrákkal, tudatossággal, intuícióval vagy a saját tudatalattival végzett munkaként is értelmezheti. Az olyan fogalmak, mint a saját lényegünkhöz, a szellemhez vagy az univerzumhoz való kapcsolódás, személyes spirituális értelmezések – nem orvosi hatásállítások.",
   },
 ];
 
 const brainWaves = [
-  ["Gamma", "Sehr schnelle Aktivität; häufig mit intensiver Informationsverarbeitung verbunden."],
-  ["Beta", "Typisch für waches Denken, Aufmerksamkeit und aktive Alltagsverarbeitung."],
-  ["Alpha", "Wird häufig mit entspannter Wachheit und einem ruhigeren Zustand in Verbindung gebracht."],
-  ["Theta", "Kann bei Schläfrigkeit, tiefer Entspannung oder meditativen Zuständen auftreten."],
-  ["Delta", "Ist vor allem mit tiefem, traumlosem Schlaf verbunden."],
+  ["Gamma", "Nagyon gyors aktivitás; gyakran intenzív információfeldolgozással hozzák kapcsolatba."],
+  ["Beta", "Jellemző az éber gondolkodásra, figyelemre és aktív hétköznapi információfeldolgozásra."],
+  ["Alpha", "Gyakran a nyugodt éberséggel és kiegyensúlyozottabb állapottal hozzák összefüggésbe."],
+  ["Theta", "Álmosság, mély relaxáció vagy meditatív állapotok során jelenhet meg."],
+  ["Delta", "Elsősorban a mély, álom nélküli alváshoz kapcsolódik."],
 ];
 
 export default function Klangmeditation() {
   const [active, setActive] = useState("kristall");
   const item = instruments[active];
-  const schemas = [localBusinessSchema(), breadcrumbSchema([{ name: "Startseite", path: "/" }, { name: "Klangmeditation", path: "/klangmeditation" }])];
+  const schemas = [localBusinessSchema(), breadcrumbSchema([{ name: "Főoldal", path: "/" }, { name: "Hangmeditáció", path: "/klangmeditation" }])];
   return (
     <>
-      <Seo title="Klangmeditation in Mülheim mit Kristall- & Klangschalen" description="Klangmeditation in Mülheim an der Ruhr mit 7 Kristallklangschalen und 9 handgefertigten tibetischen Klangschalen. Erfahre mehr über meine Schalen, Ablauf, mögliche Erfahrungen, Angebote und Preise." path="/klangmeditation" schema={schemas} />
+      <Seo title="Hangmeditáció Mülheimben kristály- és tibeti hangtálakkal" description="Hangmeditáció Mülheim an der Ruhrban 7 kristály hangtállal és 9 kézzel készített tibeti hangtállal. Ismerd meg a tálakat, a menetet, a lehetséges élményeket, szolgáltatásokat és árakat." path="/klangmeditation" schema={schemas} />
       <SiteShell>
-        <PageHero kicker="Klangmeditation in Mülheim" title="Du musst nicht still werden. Du darfst erst einmal nur zuhören." text="Du musst weder meditieren können noch deinen Kopf auf Knopfdruck ausschalten. Du darfst es dir einfach bequem machen, zuhören und für eine Weile nichts leisten müssen." image={IMAGES.bowls} imageAlt="Kristall- und tibetische Klangschalen für Klangmeditation in Mülheim" tone="dark">
-          <Flex mt={6} gap={3} wrap="wrap"><Action href="/angebote" light>Angebote ansehen</Action><Action href="/preise" light secondary>Preise</Action></Flex>
+        <PageHero kicker="Hangmeditáció Mülheimben" title="Nem kell elcsendesedned. Először elég csak hallgatnod." text="Nem kell tudnod meditálni, és nem kell egy gombnyomásra kikapcsolnod a gondolataidat. Egyszerűen helyezkedj el kényelmesen, hallgasd a hangokat, és egy ideig ne kelljen semmit teljesítened." image={IMAGES.bowls} imageAlt="Kristály- és tibeti hangtálak mülheimi hangmeditációhoz" tone="dark">
+          <Flex mt={6} gap={3} wrap="wrap"><Action href="/angebote" light>Szolgáltatások megtekintése</Action><Action href="/preise" light secondary>Árak</Action></Flex>
         </PageHero>
 
-        <Section kicker="Was ist Klangmeditation?" title="Ein Klangbad ist kein Wasserbad – sondern eine Auszeit aus Klang, Resonanz und Stille." intro="Die Sitzung verbindet meine Klangschalen, eine bequeme Lagerung, eine kurze Atemübung oder das sanfte Abklopfen der Meridiane, Stille und persönliche Begleitung.">
+        <Section kicker="Mi a hangmeditáció?" title="A hangfürdő nem vízfürdő – hanem kikapcsolódás hangokkal, rezonanciával és csenddel." intro="Az alkalom a hangtálaimat, kényelmes elhelyezkedést, egy rövid légzőgyakorlatot vagy a meridiánok gyengéd kopogtatását, csendet és személyes kísérést kapcsolja össze.">
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={7} maxW="920px">
-            <Text color="#6C5438" fontSize="16px" lineHeight="1.85">Du liegst bequem auf einer warmen Matte, wirst liebevoll gelagert und zugedeckt und hörst die unterschiedlichen Klangfarben meiner Schalen. Auf Wunsch können sanfte positive Affirmationen Teil deiner Klangreise sein.</Text>
-            <Text color={C.muted} fontSize="15px" lineHeight="1.85">Es gibt nichts zu erreichen. Gedanken dürfen da sein, Ruhe darf entstehen – und wenn sie an einem Tag weniger tief ist, ist das genauso in Ordnung. Nach dem Klangbad bleibt bewusst Zeit zum Nachspüren.</Text>
+            <Text color="#6C5438" fontSize="16px" lineHeight="1.85">Kényelmesen fekszel egy meleg matracon, gondosan elhelyezlek és betakarlak, miközben hallgatod a tálak különböző hangszíneit. Kérésre finom pozitív megerősítések is részei lehetnek a hangutazásnak.</Text>
+            <Text color={C.muted} fontSize="15px" lineHeight="1.85">Semmit sem kell elérni. A gondolatok jelen lehetnek, a nyugalom megszülethet – és ha egy adott napon kevésbé mély, az is teljesen rendben van. A hangfürdő után tudatosan hagyunk időt az utórezgésekre.</Text>
           </Grid>
         </Section>
 
@@ -82,9 +82,9 @@ export default function Klangmeditation() {
           <Box bg={C.paper} rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }} border="1px solid" borderColor={C.line}>
             <Grid templateColumns={{ base: "1fr", lg: ".86fr 1.14fr" }} gap={{ base: 9, lg: 14 }} alignItems="start">
               <Box>
-                <Kicker>Meine Klangschalen</Kicker>
-                <Display mt={5}>Meine Klangschalen sind das Herzstück dieser besonderen Klangwelt.</Display>
-                <Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">Ich verbinde die leuchtende Klarheit meiner gefrosteten Kristallklangschalen mit der warmen Tiefe meiner handgefertigten tibetischen Klangschalen. Beide Sets haben ihren ganz eigenen Charakter – und genau dieses Zusammenspiel macht meinen Klangraum für mich so besonders.</Text>
+                <Kicker>A hangtálaim</Kicker>
+                <Display mt={5}>A hangtálaim ennek a különleges hangvilágnak a szívét jelentik.</Display>
+                <Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">A matt kristály hangtálaim ragyogó tisztaságát a kézzel készített tibeti hangtálaim meleg mélységével kapcsolom össze. Mindkét készletnek teljesen saját karaktere van – számomra éppen ez a találkozás teszi különlegessé a hangteret.</Text>
                 <Flex mt={7} gap={2} wrap="wrap">
                   {Object.entries(instruments).map(([key, value]) => (
                     <Button key={key} onClick={() => setActive(key)} h="42px" px={5} rounded="14px" bg={active === key ? C.mossDark : C.sand} color={active === key ? "white" : C.ink} border="1px solid" borderColor={active === key ? C.mossDark : C.goldSoft} fontSize="12px" fontWeight="760">{value.label}</Button>
@@ -102,9 +102,9 @@ export default function Klangmeditation() {
           </Box>
         </Container>
 
-        <Section kicker="Warum beide?" title="Helle Klarheit trifft auf tiefe, warme Resonanz." intro="Das Zusammenspiel meiner Kristall- und tibetischen Klangschalen schafft einen vielschichtigen, schützenden Klangteppich: oben klar, sphärisch und schwebend, darunter tiefer, obertonreich und erdiger – mit bewusster Stille dazwischen. Dabei darf der Verstand ruhiger werden und körperliche Anspannung sich subjektiv weicher anfühlen, ohne dass ich eine bestimmte Wirkung verspreche.">
+        <Section kicker="Miért mindkettő?" title="Világos tisztaság találkozik mély, meleg rezonanciával." intro="A kristály- és tibeti hangtálaim együtt sokrétegű, körülölelő hangszőnyeget alkotnak: felül tiszta, éteri és lebegő, alatta mélyebb, felhangokban gazdagabb és földközelibb – tudatos csendekkel közöttük. Közben a gondolatok lelassulhatnak, a testi feszültség pedig szubjektíven enyhébbnek érződhet, anélkül hogy meghatározott hatást ígérnék.">
           <Grid templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }} gap={3}>
-            {[ ["01","Kristall", "Klare, helle und lang ausklingende Töne geben dem Klangraum eine feine, sphärische Ebene."], ["02","Tibetische Schalen", "Tiefere Grundtöne und reichhaltige Obertöne ergänzen das Klangbild mit einer wärmeren, körperlich oft deutlicher wahrgenommenen Resonanz."], ["03","Stille", "Auch die Pausen gehören zu meiner Klangmeditation. Sie geben dir Zeit, wahrzunehmen und die letzten Töne in Ruhe nachklingen zu lassen."] ].map(([no,title,text]) => <Box key={no} bg={no==="02"?C.sand:C.paper} rounded="24px" p={6} border="1px solid" borderColor={no==="02"?C.goldSoft:C.line}><Text color={C.gold} fontSize="10px" fontWeight="800">{no}</Text><Heading mt={5} fontSize="20px" letterSpacing="-.03em" fontWeight="650">{title}</Heading><Text mt={3} color={C.muted} fontSize="13px" lineHeight="1.75">{text}</Text></Box>)}
+            {[ ["01","Kristály", "Tiszta, világos és hosszan lecsengő hangok finom, éteri réteget adnak a hangtérnek."], ["02","Tibeti tálak", "A mélyebb alaphangok és gazdag felhangok melegebb, testileg gyakran erősebben érzékelhető rezonanciával egészítik ki a hangképet."], ["03","Csend", "A szünetek is a hangmeditáció részei. Időt adnak arra, hogy érzékelj, és hagyd az utolsó hangokat nyugodtan tovább rezegni."] ].map(([no,title,text]) => <Box key={no} bg={no==="02"?C.sand:C.paper} rounded="24px" p={6} border="1px solid" borderColor={no==="02"?C.goldSoft:C.line}><Text color={C.gold} fontSize="10px" fontWeight="800">{no}</Text><Heading mt={5} fontSize="20px" letterSpacing="-.03em" fontWeight="650">{title}</Heading><Text mt={3} color={C.muted} fontSize="13px" lineHeight="1.75">{text}</Text></Box>)}
           </Grid>
         </Section>
 
@@ -112,24 +112,24 @@ export default function Klangmeditation() {
           <Box bg={C.slate} rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }} border="1px solid" borderColor={C.goldSoft}>
             <Grid templateColumns={{ base: "1fr", lg: ".75fr 1.25fr" }} gap={{ base: 8, lg: 14 }}>
               <Box>
-                <Kicker>Mögliche Erfahrungen</Kicker>
-                <Display mt={5}>Was Klänge für dich bedeuten können – ohne Heilversprechen.</Display>
-                <Text mt={5} color={C.muted} fontSize="13px" lineHeight="1.85">Klangmeditation wird sehr unterschiedlich erlebt. Die folgenden Punkte sammeln körperliche, emotionale, mentale und spirituelle Themen aus meinem ganzheitlichen Ansatz. Sie sind keine Garantie und keine medizinisch zugesicherte Wirkung.</Text>
+                <Kicker>Lehetséges élmények</Kicker>
+                <Display mt={5}>Mit jelenthetnek számodra a hangok – gyógyulási ígéret nélkül.</Display>
+                <Text mt={5} color={C.muted} fontSize="13px" lineHeight="1.85">A hangmeditációt mindenki másképp éli meg. Az alábbi pontok a holisztikus megközelítésem testi, érzelmi, mentális és spirituális témáit foglalják össze. Ezek nem garanciák és nem orvosilag igazolt hatások.</Text>
               </Box>
               <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={3}>
                 {experiences.map((entry, index)=><Box key={entry.title} bg={index===3?C.mist:C.paper} rounded="22px" p={5} border="1px solid" borderColor={C.line}><Text fontSize="10px" fontWeight="800" letterSpacing=".1em" textTransform="uppercase" color={index===3?C.moss:C.gold}>{String(index+1).padStart(2,"0")}</Text><Heading mt={3} fontSize="17px" fontWeight="700">{entry.title}</Heading><Text mt={3} color={C.muted} fontSize="12px" lineHeight="1.8">{entry.text}</Text></Box>)}
               </Grid>
             </Grid>
-            <Notice mt={6}><strong>Wichtig:</strong> Meine Klangmeditation ist ein Entspannungsangebot und keine medizinische, psychotherapeutische oder heilkundliche Behandlung. Sie kann – wenn es für dich und deine behandelnden Fachpersonen passt – ergänzend neben einer Behandlung genutzt werden, aber niemals anstelle davon. Ich stelle keine Diagnosen, behandle keine Erkrankungen und gebe kein Heilversprechen.</Notice>
+            <Notice mt={6}><strong>Fontos:</strong> A hangmeditációm relaxációs szolgáltatás, nem orvosi, pszichoterápiás vagy természetgyógyászati kezelés. Ha neked és a kezelő szakembereidnek is megfelelő, kiegészítőként használható kezelés mellett, de soha nem helyette. Nem állítok fel diagnózist, nem kezelek betegségeket, és nem teszek gyógyulásra vonatkozó ígéretet.</Notice>
           </Box>
         </Container>
 
-        <Section kicker="Nervensystem & Gehirnwellen" title="Was hinter Ruhe und Aufmerksamkeit steckt – verständlich erklärt." intro="Begriffe wie Sympathikus, Parasympathikus oder Gamma-, Beta-, Alpha-, Theta- und Delta-Wellen tauchen im Zusammenhang mit Meditation häufig auf. Hier ordne ich sie verständlich ein – nicht als Heil- oder Wirkversprechen.">
+        <Section kicker="Idegrendszer és agyhullámok" title="Mi áll a nyugalom és figyelem mögött – érthetően elmagyarázva." intro="A szimpatikus és paraszimpatikus idegrendszer, valamint a gamma-, béta-, alfa-, théta- és delta-hullámok fogalma gyakran felmerül meditáció kapcsán. Itt érthetően helyezem őket kontextusba – nem gyógyulási vagy hatásígéretként.">
           <Grid templateColumns={{ base: "1fr", lg: ".78fr 1.22fr" }} gap={4} alignItems="stretch">
             <Box bg={C.sand} rounded="24px" p={{ base: 5, md: 6 }} border="1px solid" borderColor={C.goldSoft}>
-              <Kicker>Autonomes Nervensystem</Kicker>
-              <Heading mt={4} fontSize={{ base: "20px", md: "22px" }} fontWeight="650">Aktivierung und Erholung gehören beide zu uns.</Heading>
-              <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.8">Der Sympathikus wird vereinfacht mit Aktivierung und Stressreaktion verbunden, der Parasympathikus mit Ruhe und Erholung. Eine geschützte Umgebung, langsames Atmen und wenig äußere Anforderungen können Entspannung unterstützen. Ich verspreche jedoch nicht, dass meine Klangschalen Puls oder Blutdruck gezielt senken oder Erkrankungen des Nervensystems behandeln.</Text>
+              <Kicker>Autonóm idegrendszer</Kicker>
+              <Heading mt={4} fontSize={{ base: "20px", md: "22px" }} fontWeight="650">Az aktiváció és a pihenés egyaránt természetes része a működésünknek.</Heading>
+              <Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.8">Leegyszerűsítve a szimpatikus idegrendszert az aktivációval és stresszreakcióval, a paraszimpatikust a nyugalommal és regenerációval szokás összekapcsolni. Védett környezet, lassú légzés és kevés külső elvárás támogathatja a relaxációt. Ugyanakkor nem ígérem, hogy a hangtálak célzottan csökkentik a pulzust vagy vérnyomást, illetve idegrendszeri betegségeket kezelnek.</Text>
             </Box>
 
             <Box>
@@ -157,7 +157,7 @@ export default function Klangmeditation() {
                       </Flex>
                       <Text className="brain-wave-copy" mt={5} color={C.muted} fontSize="12px" lineHeight="1.75">{text}</Text>
                     </Box>
-                    <Text color={C.muted} fontSize="10px" lineHeight="1.4">Mit der Maus entdecken</Text>
+                    <Text color={C.muted} fontSize="10px" lineHeight="1.4">Fedezd fel egérrel</Text>
                   </Flex>
                 ))}
               </Box>
@@ -172,13 +172,13 @@ export default function Klangmeditation() {
               </Grid>
             </Box>
           </Grid>
-          <Notice mt={5}>Auch wenn Klangmeditation subjektiv sehr tief entspannend erlebt werden kann, verspreche ich nicht, dass meine Klangschalen dein Gehirn gezielt von einer Wellenform in eine andere „bringen“, einen Tiefschlafzustand erzeugen oder medizinische Regeneration auslösen. Klangmeditation ist keine medizinische Behandlung und ersetzt sie nicht.</Notice>
+          <Notice mt={5}>Bár a hangmeditáció szubjektíven nagyon mélyen relaxálónak élhető meg, nem ígérem, hogy a hangtálak célzottan egyik agyhullám-tartományból a másikba „viszik” az agyat, mélyalvási állapotot hoznak létre vagy orvosi értelemben vett regenerációt idéznek elő. A hangmeditáció nem orvosi kezelés, és nem helyettesíti azt.</Notice>
         </Section>
 
-        <Box py={{ base: 12, md: 16 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: "1.15fr .85fr" }} gap={4}><Photo src={IMAGES.session} alt="Vorbereitete Klangschalen für eine persönliche Sitzung" height={{ base: "390px", md: "540px" }} /><Flex bg={C.paper} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" border="1px solid" borderColor={C.line}><Kicker>Deine Sitzung</Kicker><Box><Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Von der Einzelsitzung bis zur Begleitung bei dir vor Ort.</Heading><Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">Für Einzelpersonen, Paare, Mutter und Kind, Schwangere ab dem zweiten Trimester sowie besondere Lebenssituationen gibt es jeweils einen eigenen Rahmen – mit eigener Detailseite und transparenten Preisen.</Text><Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Wenn ein Hausbesuch vereinbart wird, kommen zum Sitzungspreis Fahrtkosten für Anfahrt und Benzin hinzu. Wie hoch sie sind, hängt von der Entfernung ab und wird immer vor dem Termin klar mit dir abgesprochen.</Text><Flex mt={6} gap={3} wrap="wrap"><Action href="/angebote">Alle Angebote</Action><Action href="/preise" secondary>Preise ansehen</Action></Flex></Box></Flex></Grid></Container></Box>
+        <Box py={{ base: 12, md: 16 }}><Container maxW="1400px" px={{ base: 3, md: 5 }}><Grid templateColumns={{ base: "1fr", lg: "1.15fr .85fr" }} gap={4}><Photo src={IMAGES.session} alt="Előkészített hangtálak egy személyes alkalomhoz" height={{ base: "390px", md: "540px" }} /><Flex bg={C.paper} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" border="1px solid" borderColor={C.line}><Kicker>A te alkalmad</Kicker><Box><Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Az egyéni alkalomtól a helyszíni kísérésig.</Heading><Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">Egyéni résztvevőknek, pároknak, anya és gyermek számára, a második trimesztertől várandósoknak, valamint különleges élethelyzetekre külön-külön kialakított keret érhető el – saját részletes oldallal és átlátható árakkal.</Text><Text mt={4} color={C.muted} fontSize="13px" lineHeight="1.75">Házhoz látogatás esetén az alkalom díján felül utazási és üzemanyagköltség merül fel. Ennek összege a távolságtól függ, és mindig egyértelműen, előre egyeztetjük.</Text><Flex mt={6} gap={3} wrap="wrap"><Action href="/angebote">Összes szolgáltatás</Action><Action href="/preise" secondary>Árak megtekintése</Action></Flex></Box></Flex></Grid></Container></Box>
 
-        <Section kicker="Sicherheit" title="Entspannung darf begleiten. Medizinische Behandlung ersetzt sie nicht." intro="Wenn gesundheitliche oder psychische Themen eine Rolle spielen, soll die Klangmeditation höchstens ergänzend stattfinden – niemals anstelle notwendiger fachlicher Behandlung." compact>
-          <Flex gap={3} wrap="wrap"><Action href="/fuer-wen" secondary>Wann ist Vorsicht wichtig?</Action><Action href={SITE.phoneHref}>Persönlich nachfragen</Action></Flex>
+        <Section kicker="Biztonság" title="A relaxáció támogathat. Az orvosi kezelést nem helyettesíti." intro="Ha egészségügyi vagy pszichés témák is érintettek, a hangmeditáció legfeljebb kiegészítő szerepet tölthet be – szükséges szakellátás helyett soha." compact>
+          <Flex gap={3} wrap="wrap"><Action href="/fuer-wen" secondary>Mikor fontos az óvatosság?</Action><Action href={SITE.phoneHref}>Személyes egyeztetés</Action></Flex>
         </Section>
       </SiteShell>
     </>

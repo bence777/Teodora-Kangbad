@@ -20,30 +20,30 @@ import PageHero from "../components/PageHero";
 import Section from "../components/Section";
 import { IMAGES, PROCESS, SITE } from "../data/site";
 
-export default function Ablauf() {
+export default function Menete() {
   const [step, setStep] = useState(0);
   const current = PROCESS[step];
 
   const extraStepText =
     step === 1
-      ? "Nach dem Schließen deiner Augen stimme ich dich mit sanften Worten auf die Entspannung ein."
+      ? "Miután becsukod a szemed, lágy szavakkal segítelek ráhangolódni a relaxációra."
       : null;
 
   return (
     <>
       <Seo
-        title="Ablauf einer Klangmeditation"
-        description="So läuft eine Klangmeditation bei Teodora Abel ab: Ankommen, Einstimmen, Klangbad, Nachspüren und ein ruhiger Abschluss."
+        title="A hangmeditáció menete"
+        description="Így zajlik egy hangmeditáció Teodora Abelnél: megérkezés, ráhangolódás, hangfürdő, utórezgések és nyugodt lezárás."
         path="/ablauf"
       />
 
       <SiteShell>
         <PageHero
-          kicker="Ablauf"
-          title="Du darfst vorher wissen, was dich erwartet – und danach einfach loslassen."
-          text="Vom ersten Gespräch bis zum ruhigen Abschluss begleite ich dich Schritt für Schritt. Der Ablauf gibt Orientierung und bleibt trotzdem flexibel genug für das, was du an diesem Tag brauchst."
+          kicker="Menete"
+          title="Előre tudhatod, mire számíthatsz – utána pedig egyszerűen elengedheted magad."
+          text="Az első beszélgetéstől a nyugodt lezárásig lépésről lépésre kísérlek. A folyamat kapaszkodót ad, mégis elég rugalmas ahhoz, hogy ahhoz igazodjon, amire azon a napon szükséged van."
           image={IMAGES.session}
-          imageAlt="Vorbereitung einer Klangsession"
+          imageAlt="Hangmeditációs alkalom előkészítése"
           tone="dark"
         />
 
@@ -61,7 +61,7 @@ export default function Ablauf() {
                 alignItems="stretch"
               >
                 <Box minW={0}>
-                  <Kicker>Deine Sitzung</Kicker>
+                  <Kicker>A te alkalmad</Kicker>
 
                   <Display
                     mt={4}
@@ -73,7 +73,7 @@ export default function Ablauf() {
                     }}
                     lineHeight={{ base: "1.02", lg: "inherit" }}
                   >
-                    Fünf ruhige Schritte.
+                    Öt nyugodt lépés.
                   </Display>
 
                   <Grid
@@ -131,7 +131,7 @@ export default function Ablauf() {
                     fontWeight="800"
                     letterSpacing=".14em"
                   >
-                    SCHRITT {current.no}
+                    LÉPÉS {current.no}
                   </Text>
 
                   <Box minW={0}>
@@ -193,23 +193,23 @@ export default function Ablauf() {
         </Box>
 
         <Section
-          kicker="Was du mitbringst"
-          title="Fast nichts – und genau das ist der Punkt."
-          intro="Du brauchst nicht viel mitzubringen. Hauptsache, du kannst es dir bequem machen."
+          kicker="Amit hozz magaddal"
+          title="Szinte semmit – és éppen ez a lényeg."
+          intro="Nem kell sok mindent hoznod. A lényeg, hogy kényelmesen el tudj helyezkedni."
         >
           <Grid
             templateColumns={{ base: "1fr", md: "repeat(3,1fr)" }}
             gap={3}
           >
             {[
-              ["Ein großes Handtuch", "Als Unterlage für die Matte."],
+              ["Egy nagy törölköző", "Alátétként a matracra."],
               [
-                "Bequeme Kleidung",
-                "Nichts Enges; warme Socken sind sinnvoll.",
+                "Kényelmes ruházat",
+                "Semmi szoros; a meleg zokni hasznos lehet.",
               ],
               [
-                "Offenheit",
-                "Du musst keine Meditationserfahrung mitbringen.",
+                "Nyitottság",
+                "Nincs szükséged meditációs tapasztalatra.",
               ],
             ].map(([t, x]) => (
               <Box key={t} bg={C.paper} rounded="24px" p={6}>
@@ -247,7 +247,7 @@ export default function Ablauf() {
               justify="space-between"
               minH={{ base: "380px", md: "520px" }}
             >
-              <Kicker light>Nach dem Klang</Kicker>
+              <Kicker light>A hangok után</Kicker>
 
               <Box>
                 <Heading
@@ -256,7 +256,7 @@ export default function Ablauf() {
                   letterSpacing="-.045em"
                   fontWeight="560"
                 >
-                  Auch das Zurückkommen bekommt Zeit.
+                  A visszatérésre is hagyunk időt.
                 </Heading>
 
                 <Text
@@ -265,24 +265,24 @@ export default function Ablauf() {
                   fontSize="14px"
                   lineHeight="1.8"
                 >
-                  Nach dem Klangbad bleiben etwa zehn Minuten zum Nachspüren.
-                  Erst danach begleiten dich sanfte Koshi-Klänge und ein paar
-                  ruhige Worte langsam wieder zurück in den Raum.
+                  A hangfürdő után körülbelül tíz perc marad az utórezgések megfigyelésére.
+                  Csak ezután kísérnek vissza lágy Koshi-hangok és néhány
+                  nyugodt szó lassan újra a jelenbe.
                 </Text>
               </Box>
             </Flex>
 
             <Photo
               src={IMAGES.studio}
-              alt="Ruhige Atmosphäre zum Nachspüren"
+              alt="Nyugodt légkör az utórezgésekhez"
               height={{ base: "390px", md: "520px" }}
             />
           </Grid>
         </Container>
 
         <Section
-          kicker="Erster Termin"
-          title="Noch Fragen, bevor du zusagst?"
+          kicker="Első alkalom"
+          title="Van még kérdésed, mielőtt időpontot kérsz?"
           compact
         >
           <Text
@@ -291,15 +291,15 @@ export default function Ablauf() {
             lineHeight="1.8"
             maxW="720px"
           >
-            Ruf mich gern an, wenn du vor deinem ersten Termin noch etwas
-            wissen möchtest. So können wir Fragen oder Besonderheiten ganz
-            unkompliziert besprechen.
+            Hívj bátran, ha az első alkalom előtt még szeretnél valamit
+            megkérdezni. Így a kérdéseket vagy különleges szempontokat teljesen
+            egyszerűen át tudjuk beszélni.
           </Text>
 
           <Flex mt={6} gap={3} wrap="wrap">
             <Action href={SITE.phoneHref}>{SITE.phoneDisplay}</Action>
             <Action href="/faq" secondary>
-              Häufige Fragen
+              Gyakori kérdések
             </Action>
           </Flex>
         </Section>

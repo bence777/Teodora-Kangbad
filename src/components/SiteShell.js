@@ -133,9 +133,9 @@ function Header() {
           px={{ base: 4, md: 5 }}
         >
           <Flex minH={{ base: "60px", md: "66px" }} align="center" justify="space-between" gap={5}>
-            <Box as="a" href="/" aria-label="Teodora Abel Startseite" _hover={{ textDecoration: "none" }}>
+            <Box as="a" href="/" aria-label="Teodora Abel főoldal" _hover={{ textDecoration: "none" }}>
               <Text fontWeight="820" fontSize="16px" letterSpacing="-.035em">Teodora Abel</Text>
-              <Text mt="1px" color={C.muted} fontSize="9px" letterSpacing=".1em" textTransform="uppercase">Klangmeditation · Mülheim</Text>
+              <Text mt="1px" color={C.muted} fontSize="9px" letterSpacing=".1em" textTransform="uppercase">Hangmeditáció · Mülheim</Text>
             </Box>
 
             <Flex display={{ base: "none", xl: "flex" }} gap={6} align="center">
@@ -148,7 +148,7 @@ function Header() {
 
             <Flex align="center" gap={2}>
               <Box as="a" href={SITE.phoneHref} display={{ base: "none", sm: "inline-flex" }} minH="42px" px={4} rounded="14px" alignItems="center" bg={C.ink} color="white" fontSize="12px" fontWeight="760" _hover={{ textDecoration: "none", bg: C.mossDark }}>
-                Termin vereinbaren
+                Időpont egyeztetése
               </Box>
               <Button
                 display={{ base: "inline-flex", xl: "none" }}
@@ -164,7 +164,7 @@ function Header() {
                 aria-expanded={open}
                 aria-controls="mobile-navigation"
               >
-                {open ? "Schließen" : "Menü"}
+                {open ? "Bezárás" : "Menü"}
               </Button>
             </Flex>
           </Flex>
@@ -177,8 +177,8 @@ function Header() {
                 </Box>
               ))}
               <Grid templateColumns="1fr 1fr" gap={2} pt={3} borderTop="1px solid" borderColor={C.line}>
-                <Box as="a" href="/faq" minH="44px" display="flex" alignItems="center" justifyContent="center" rounded="14px" bg={C.bg} fontSize="12px" fontWeight="720">FAQ</Box>
-                <Box as="a" href="/kontakt" minH="44px" display="flex" alignItems="center" justifyContent="center" rounded="14px" bg={C.bg} fontSize="12px" fontWeight="720">Kontakt</Box>
+                <Box as="a" href="/faq" minH="44px" display="flex" alignItems="center" justifyContent="center" rounded="14px" bg={C.bg} fontSize="12px" fontWeight="720">GYIK</Box>
+                <Box as="a" href="/kontakt" minH="44px" display="flex" alignItems="center" justifyContent="center" rounded="14px" bg={C.bg} fontSize="12px" fontWeight="720">Kapcsolat</Box>
               </Grid>
             </Stack>
           )}
@@ -190,15 +190,15 @@ function Header() {
 
 function Footer() {
   const navigationLinks = [
-    ["Klangmeditation", "/klangmeditation"],
-    ["Angebote", "/angebote"],
-    ["Preise", "/preise"],
-    ["Für wen", "/fuer-wen"],
-    ["Ablauf", "/ablauf"],
-    ["Über mich", "/ueber-mich"],
-    ["Erfahrungen", "/erfahrungen"],
-    ["FAQ", "/faq"],
-    ["Kontakt", "/kontakt"],
+    ["Hangmeditáció", "/klangmeditation"],
+    ["Szolgáltatások", "/angebote"],
+    ["Árak", "/preise"],
+    ["Kinek ajánlott", "/fuer-wen"],
+    ["Menete", "/ablauf"],
+    ["Rólam", "/ueber-mich"],
+    ["Tapasztalatok", "/erfahrungen"],
+    ["GYIK", "/faq"],
+    ["Kapcsolat", "/kontakt"],
   ];
 
   return (
@@ -213,7 +213,7 @@ function Footer() {
       <Container maxW="1400px" px={{ base: 5, md: 7 }} py={{ base: 9, md: 12 }}>
         <Grid templateColumns={{ base: "1fr", lg: "1.05fr 1.35fr" }} gap={{ base: 12, lg: 16 }}>
           <Box>
-            <Kicker light>Ein ruhiger erster Schritt</Kicker>
+            <Kicker light>Egy nyugodt első lépés</Kicker>
             <Heading
               mt={5}
               fontSize={{ base: "31px", md: "40px" }}
@@ -222,21 +222,21 @@ function Footer() {
               fontWeight="560"
               maxW="610px"
             >
-              Du musst noch nicht genau wissen, was zu dir passt. Melde dich gern persönlich.
+              Nem kell még pontosan tudnod, mi illik hozzád. Keress bátran személyesen.
             </Heading>
             <Text mt={5} maxW="560px" color="rgba(255,255,255,.62)" fontSize="13px" lineHeight="1.75">
-              Klangmeditation in Mülheim an der Ruhr – persönlich, ruhig und mit Zeit für das, was du gerade brauchst.
+              Hangmeditáció Mülheim an der Ruhrban – személyesen, nyugodtan, időt hagyva arra, amire éppen szükséged van.
             </Text>
             <Flex mt={7} gap={3} wrap="wrap">
               <Action href={SITE.phoneHref} light>{SITE.phoneDisplay}</Action>
-              <Action href={SITE.emailHref} light secondary>E-Mail schreiben</Action>
-              <Action href="/kontakt" light secondary>Anfahrt & Kontakt</Action>
+              <Action href={SITE.emailHref} light secondary>E-mail írása</Action>
+              <Action href="/kontakt" light secondary>Megközelítés és kapcsolat</Action>
             </Flex>
           </Box>
 
           <Grid templateColumns={{ base: "1fr", sm: "1.35fr .65fr" }} gap={{ base: 10, md: 12 }}>
             <Box>
-              <Kicker light>Leistungen</Kicker>
+              <Kicker light>Szolgáltatások</Kicker>
               <Grid mt={5} templateColumns={{ base: "1fr", md: "1fr 1fr" }} gapX={8} gapY={3}>
                 {SERVICES.map((service) => (
                   <Box
@@ -255,7 +255,7 @@ function Footer() {
             </Box>
 
             <Box>
-              <Kicker light>Navigation</Kicker>
+              <Kicker light>Navigáció</Kicker>
               <Stack mt={5} gap={3}>
                 {navigationLinks.map(([label, href]) => (
                   <Box
@@ -282,17 +282,17 @@ function Footer() {
           gap={6}
         >
           <Box>
-            <Kicker light>Studio</Kicker>
+            <Kicker light>Stúdió</Kicker>
             <Text mt={2} fontSize="13px" lineHeight="1.65">
               {SITE.address[0]}<br />{SITE.address[1]}
             </Text>
           </Box>
           <Box>
-            <Kicker light>Sitzungen & Termine</Kicker>
+            <Kicker light>Alkalmak és időpontok</Kicker>
             <Text mt={2} fontSize="13px" lineHeight="1.65">{SITE.hours}</Text>
           </Box>
           <Box>
-            <Kicker light>Kontakt</Kicker>
+            <Kicker light>Kapcsolat</Kicker>
             <Text mt={2} fontSize="13px" lineHeight="1.65">
               <Box as="a" href={SITE.phoneHref} display="block" _hover={{ color: "white" }}>{SITE.phoneDisplay}</Box>
               <Box as="a" href={SITE.emailHref} display="block" _hover={{ color: "white" }}>{SITE.email}</Box>
@@ -312,11 +312,11 @@ function Footer() {
           lineHeight="1.6"
         >
           <Text maxW="800px">
-            Klangmeditation dient der Entspannung und stellt keine medizinische, psychotherapeutische oder heilkundliche Behandlung dar. Es werden keine Diagnosen oder Heilversprechen abgegeben.
+            A hangmeditáció relaxációs célt szolgál, és nem minősül orvosi, pszichoterápiás vagy természetgyógyászati kezelésnek. Nem állítok fel diagnózist, és nem teszek gyógyulásra vonatkozó ígéretet.
           </Text>
           <Flex gap={5} flexShrink="0">
-            <Box as="a" href="/impressum" _hover={{ color: "white", textDecoration: "none" }}>Impressum</Box>
-            <Box as="a" href="/datenschutz" _hover={{ color: "white", textDecoration: "none" }}>Datenschutz</Box>
+            <Box as="a" href="/impressum" _hover={{ color: "white", textDecoration: "none" }}>Impresszum</Box>
+            <Box as="a" href="/datenschutz" _hover={{ color: "white", textDecoration: "none" }}>Adatvédelem</Box>
           </Flex>
         </Flex>
       </Container>
@@ -327,13 +327,13 @@ function Footer() {
 export default function SiteShell({ children, hideMobileCta = false }) {
   return (
     <Box bg={C.bg} color={C.ink} minH="100vh">
-      <Box as="a" href="#main" className="skip-link">Zum Inhalt springen</Box>
+      <Box as="a" href="#main" className="skip-link">Ugrás a tartalomhoz</Box>
       <Header />
       <Box as="main" id="main">{children}</Box>
       <Footer />
       {!hideMobileCta && (
         <Box display={{ base: "block", md: "none" }} position="fixed" left={3} right={3} bottom={3} zIndex="60">
-          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(73,59,43,.24)">Termin vereinbaren</Box>
+          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(73,59,43,.24)">Időpont egyeztetése</Box>
         </Box>
       )}
     </Box>
