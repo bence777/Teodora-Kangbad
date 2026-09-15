@@ -5,6 +5,8 @@ export const SITE = {
   phoneDisplay: "0174 7755331",
   phoneHref: "tel:+491747755331",
   phoneE164: "+491747755331",
+  email: "teodora.abel1982@gmail.com",
+  emailHref: "mailto:teodora.abel1982@gmail.com",
   address: ["Thomasstraße 25", "45473 Mülheim an der Ruhr"],
   street: "Thomasstraße 25",
   postalCode: "45473",

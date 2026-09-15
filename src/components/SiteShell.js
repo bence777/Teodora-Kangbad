@@ -222,13 +222,14 @@ function Footer() {
               fontWeight="560"
               maxW="610px"
             >
-              Du musst noch nicht genau wissen, was zu dir passt. Ruf mich gern einfach an.
+              Du musst noch nicht genau wissen, was zu dir passt. Melde dich gern persönlich.
             </Heading>
             <Text mt={5} maxW="560px" color="rgba(255,255,255,.62)" fontSize="13px" lineHeight="1.75">
               Klangmeditation in Mülheim an der Ruhr – persönlich, ruhig und mit Zeit für das, was du gerade brauchst.
             </Text>
             <Flex mt={7} gap={3} wrap="wrap">
-              <Action href={SITE.phoneHref} light>0174 7755331</Action>
+              <Action href={SITE.phoneHref} light>{SITE.phoneDisplay}</Action>
+              <Action href={SITE.emailHref} light secondary>E-Mail schreiben</Action>
               <Action href="/kontakt" light secondary>Anfahrt & Kontakt</Action>
             </Flex>
           </Box>
@@ -277,7 +278,7 @@ function Footer() {
           mt={{ base: 10, md: 12 }}
           pt={7}
           borderTop="1px solid rgba(255,255,255,.12)"
-          templateColumns={{ base: "1fr", sm: "1fr 1fr" }}
+          templateColumns={{ base: "1fr", sm: "1fr 1fr", lg: "1fr 1fr 1fr" }}
           gap={6}
         >
           <Box>
@@ -289,6 +290,13 @@ function Footer() {
           <Box>
             <Kicker light>Sitzungen & Termine</Kicker>
             <Text mt={2} fontSize="13px" lineHeight="1.65">{SITE.hours}</Text>
+          </Box>
+          <Box>
+            <Kicker light>Kontakt</Kicker>
+            <Text mt={2} fontSize="13px" lineHeight="1.65">
+              <Box as="a" href={SITE.phoneHref} display="block" _hover={{ color: "white" }}>{SITE.phoneDisplay}</Box>
+              <Box as="a" href={SITE.emailHref} display="block" _hover={{ color: "white" }}>{SITE.email}</Box>
+            </Text>
           </Box>
         </Grid>
 

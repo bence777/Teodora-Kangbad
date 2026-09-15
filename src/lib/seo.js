@@ -14,6 +14,7 @@ export function localBusinessSchema() {
     name: `${SITE.name} – ${SITE.claim}`,
     description: "Persönliche Klangmeditation mit Kristall- und tibetischen Klangschalen in Mülheim an der Ruhr sowie ausgewählte Vor-Ort-Angebote.",
     telephone: SITE.phoneE164,
+    email: SITE.email,
     image: SITE.seoImage,
     priceRange: "40 €–450 €",
     address: {
@@ -68,6 +69,7 @@ export function serviceSchema(service) {
       ...(businessUrl ? { "@id": `${businessUrl}#business` } : {}),
       name: `${SITE.name} – ${SITE.claim}`,
       telephone: SITE.phoneE164,
+      email: SITE.email,
       address: {
         "@type": "PostalAddress",
         streetAddress: SITE.street,
@@ -94,6 +96,7 @@ export function personSchema() {
     "@type": "Person",
     ...(url ? { "@id": `${url}#teodora-abel`, url } : {}),
     name: SITE.name,
+    email: SITE.email,
     jobTitle: "Heilerziehungspflegerin",
     description: "Anbieterin für Klangmeditation und ganzheitliche Entspannung in Mülheim an der Ruhr mit Ausbildung im Bereich Kristallklangschalen.",
     knowsAbout: ["Klangmeditation", "Kristallklangschalen", "Tibetische Klangschalen", "Meditation"],
