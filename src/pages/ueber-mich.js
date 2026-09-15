@@ -73,7 +73,7 @@ export default function UeberMich() {
         >
           <Grid templateColumns={{ base: "1fr", lg: "1fr 1fr" }} gap={{ base: 6, lg: 10 }} maxW="1120px">
             <Box>
-              <Text color="#3E5848" fontSize={{ base: "16px", md: "17px" }} lineHeight="1.9">
+              <Text color="#6C5438" fontSize={{ base: "16px", md: "17px" }} lineHeight="1.9">
                 Schon als junge Erwachsene habe ich gemerkt, dass ich vieles sehr fein wahrnehme. Stimmungen, kleine Veränderungen und das, was Menschen manchmal nicht aussprechen, haben mich immer interessiert. Mit der Zeit führte mich diese Feinfühligkeit immer stärker zu Meditation, Spiritualität und der Frage, wie wir im oft lauten Alltag wieder einen ruhigeren Zugang zu uns selbst finden können.
               </Text>
               <Text mt={5} color={C.muted} fontSize="15px" lineHeight="1.9">
@@ -99,7 +99,7 @@ export default function UeberMich() {
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={4}>
             <Flex bg={C.mist} rounded="26px" p={{ base: 6, md: 7 }} minH="280px" direction="column" justify="space-between">
               <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color={C.moss}>Achtsamkeit & Raum</Text>
-              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="#3C5546">„Meine Klänge sollen dir nicht sagen, wie du dich fühlen musst. Sie geben dir Zeit, wieder bei dir selbst anzukommen.“</Text>
+              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="#674F35">„Meine Klänge sollen dir nicht sagen, wie du dich fühlen musst. Sie geben dir Zeit, wieder bei dir selbst anzukommen.“</Text>
             </Flex>
             <Flex bg={C.mossDark} color="white" rounded="26px" p={{ base: 6, md: 7 }} minH="280px" direction="column" justify="space-between">
               <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color="rgba(255,255,255,.55)">Kein Leistungsdruck</Text>
@@ -143,8 +143,8 @@ export default function UeberMich() {
                 <Kicker>Ausbildung & Erfahrung</Kicker>
                 <Box>
                   <Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Erfahrung, Ausbildung und ganz viel tägliche Arbeit mit Menschen.</Heading>
-                  <Text mt={5} color="#5D6D62" fontSize="14px" lineHeight="1.8">Für meine Arbeit mit Kristallklangschalen habe ich eine fundierte Ausbildung absolviert. Dazu kommen 15 Jahre Berufserfahrung als Heilerziehungspflegerin – Erfahrung, die meine ruhige und individuelle Begleitung bis heute prägt.</Text>
-                  <Text mt={4} color="#5D6D62" fontSize="14px" lineHeight="1.8">Ich arbeite weiterhin in Vollzeit mit Menschen mit Behinderung. Deshalb finden meine Klangsitzungen und die persönliche Terminvereinbarung montags bis samstags zwischen 15:00 und 19:00 Uhr statt.</Text>
+                  <Text mt={5} color="#776A5A" fontSize="14px" lineHeight="1.8">Für meine Arbeit mit Kristallklangschalen habe ich eine fundierte Ausbildung absolviert. Dazu kommen 15 Jahre Berufserfahrung als Heilerziehungspflegerin – Erfahrung, die meine ruhige und individuelle Begleitung bis heute prägt.</Text>
+                  <Text mt={4} color="#776A5A" fontSize="14px" lineHeight="1.8">Ich arbeite weiterhin in Vollzeit mit Menschen mit Behinderung. Deshalb finden meine Klangsitzungen und die persönliche Terminvereinbarung montags bis samstags zwischen 15:00 und 19:00 Uhr statt.</Text>
                   <Notice mt={5}><strong>Wichtig:</strong> Meine Klangmeditation ist ein Angebot zur Entspannung und persönlichen Begleitung. Sie ist keine medizinische, psychotherapeutische oder heilkundliche Behandlung und ersetzt keine notwendige fachliche Behandlung.</Notice>
                 </Box>
               </Flex>

@@ -5,16 +5,16 @@ import { NAV, SERVICES, SITE } from "../data/site";
 export const C = {
   bg: "#F7F2E8",
   paper: "#FFFDF8",
-  ink: "#30483A",
-  muted: "#6E746A",
-  line: "#DDD4C3",
-  moss: "#617968",
-  mossDark: "#405D4C",
-  mist: "#E3EBE2",
+  ink: "#493B2B",
+  muted: "#756A5C",
+  line: "#DED2BF",
+  moss: "#9A7A49",
+  mossDark: "#695237",
+  mist: "#EFE2CC",
   slate: "#EFE5D4",
   soft: "#F2EBDD",
-  gold: "#B69356",
-  goldSoft: "#E8D7B7",
+  gold: "#B68D4F",
+  goldSoft: "#E8D2AE",
   sand: "#F4EBDD",
 };
 
@@ -128,7 +128,7 @@ function Header() {
           bg="rgba(255,255,255,.90)"
           backdropFilter="blur(20px)"
           border="1px solid rgba(182,147,86,.22)"
-          boxShadow="0 12px 40px rgba(48,72,58,.08)"
+          boxShadow="0 12px 40px rgba(73,59,43,.08)"
           rounded={{ base: "20px", md: "24px" }}
           px={{ base: 4, md: 5 }}
         >
@@ -140,7 +140,7 @@ function Header() {
 
             <Flex display={{ base: "none", xl: "flex" }} gap={6} align="center">
               {NAV.map((item) => (
-                <Box key={item.href} as="a" href={item.href} fontSize="12px" fontWeight="700" color="#526557" _hover={{ color: C.ink, textDecoration: "none" }}>
+                <Box key={item.href} as="a" href={item.href} fontSize="12px" fontWeight="700" color="#75624B" _hover={{ color: C.ink, textDecoration: "none" }}>
                   {item.label}
                 </Box>
               ))}
@@ -325,7 +325,7 @@ export default function SiteShell({ children, hideMobileCta = false }) {
       <Footer />
       {!hideMobileCta && (
         <Box display={{ base: "block", md: "none" }} position="fixed" left={3} right={3} bottom={3} zIndex="60">
-          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(48,72,58,.24)">Termin vereinbaren</Box>
+          <Box as="a" href={SITE.phoneHref} display="flex" alignItems="center" justifyContent="center" minH="52px" rounded="17px" bg={C.ink} color="white" fontSize="13px" fontWeight="800" boxShadow="0 14px 36px rgba(73,59,43,.24)">Termin vereinbaren</Box>
         </Box>
       )}
     </Box>

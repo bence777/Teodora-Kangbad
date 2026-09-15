@@ -73,7 +73,7 @@ export default function Klangmeditation() {
 
         <Section kicker="Was ist Klangmeditation?" title="Ein Klangbad ist kein Wasserbad – sondern eine Auszeit aus Klang, Resonanz und Stille." intro="Die Sitzung verbindet meine Klangschalen, eine bequeme Lagerung, eine kurze Atemübung oder das sanfte Abklopfen der Meridiane, Stille und persönliche Begleitung.">
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={7} maxW="920px">
-            <Text color="#3E5848" fontSize="16px" lineHeight="1.85">Du liegst bequem auf einer warmen Matte, wirst liebevoll gelagert und zugedeckt und hörst die unterschiedlichen Klangfarben meiner Schalen. Auf Wunsch können sanfte positive Affirmationen Teil deiner Klangreise sein.</Text>
+            <Text color="#6C5438" fontSize="16px" lineHeight="1.85">Du liegst bequem auf einer warmen Matte, wirst liebevoll gelagert und zugedeckt und hörst die unterschiedlichen Klangfarben meiner Schalen. Auf Wunsch können sanfte positive Affirmationen Teil deiner Klangreise sein.</Text>
             <Text color={C.muted} fontSize="15px" lineHeight="1.85">Es gibt nichts zu erreichen. Gedanken dürfen da sein, Ruhe darf entstehen – und wenn sie an einem Tag weniger tief ist, ist das genauso in Ordnung. Nach dem Klangbad bleibt bewusst Zeit zum Nachspüren.</Text>
           </Grid>
         </Section>
