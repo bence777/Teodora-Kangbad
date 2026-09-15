@@ -8,34 +8,34 @@ import { breadcrumbSchema, localBusinessSchema, personSchema } from "../lib/seo"
 
 const journey = [
   [
-    "Hivatás és emberség",
-    "15 év gyógypedagógiai gondozás",
-    "Tizenöt éve dolgozom gyógypedagógiai gondozóként fogyatékossággal élő emberekkel, ma is teljes munkaidőben. Ez a hivatás megtanított figyelmesen meghallgatni másokat, nem merev sémákba kényszeríteni őket, és olyan közeget teremteni, ahol valaki biztonságban és elfogadva érezheti magát.",
+    "Beruf & Menschlichkeit",
+    "15 Jahre Heilerziehungspflege",
+    "Seit 15 Jahren begleite ich als Heilerziehungspflegerin Menschen mit Behinderung. Ich arbeite bis heute in Vollzeit in diesem Beruf. Er hat mich gelehrt, genau hinzuhören, Menschen nicht in ein festes Schema zu pressen und einen Rahmen zu schaffen, in dem sich jemand sicher und angenommen fühlen darf.",
   ],
   [
-    "Érzékenység",
-    "Már fiatalon is mélyebb dolgokat kerestem",
-    "Már körülbelül 18 évesen is különösen érzékenynek éltem meg magam – figyeltem a hangulatokra, energiákra és az emberek közötti finom jelzésekre. Ebből természetesen nőtt ki az érdeklődésem a spiritualitás, a meditáció és a test, elme és lélek holisztikus szemlélete iránt.",
+    "Feinfühligkeit",
+    "Schon früh auf der Suche nach mehr Tiefe",
+    "Schon mit etwa 18 Jahren habe ich mich selbst als besonders feinfühlig erlebt – aufmerksam für Stimmungen, Energien und die leisen Zwischentöne zwischen Menschen. Daraus wuchs ganz natürlich mein Interesse an Spiritualität, Meditation und einem ganzheitlichen Blick auf Körper, Geist und Seele.",
   ],
   [
     "Nepal",
-    "Egy hónapokon át tartó utazás, amely velem maradt",
-    "Egy több hónapos nepáli körutazás során mélyen elmerültem különböző meditációs formákban, a buddhizmusban és a hagyományos hangvilágokban. Ott találkoztam olyan módon a tibeti hangtálakkal és gongokkal, amely mély benyomást tett rám. Mély frekvenciáik, rezonanciáik és érezhető rezgéseik számomra a megállás egészen új formájává váltak.",
+    "Eine monatelange Reise, die geblieben ist",
+    "Auf einer monatelangen Rundreise durch Nepal tauchte ich intensiv in unterschiedliche Meditationsformen, den Buddhismus und traditionelle Klangwelten ein. Dort begegnete ich tibetischen Klangschalen und Gongs auf eine Weise, die mich tief beeindruckt hat. Ihre tiefen Frequenzen, Resonanzen und spürbaren Schwingungen wurden für mich zu einer ganz neuen Form des Innehaltens.",
   ],
   [
     "Meditation",
-    "Egy gyakorlat, amely a mindennapjaim részévé vált",
-    "Németországba visszatérve tovább szerettem volna mélyíteni ezt a belső munkát. Így ismertem meg a transzcendentális meditációt Doris Heil segítségével, akit Maharishi Mahesh Yogi képzett. Azóta naponta kétszer meditálok – nem teljesítményként, hanem a saját mindennapjaim állandó csendes tereként.",
+    "Eine Praxis, die Teil meines Alltags wurde",
+    "Zurück in Deutschland wollte ich diese innere Arbeit weiter vertiefen. So lernte ich die Transzendentale Meditation bei Doris Heil kennen, die von Maharishi Mahesh Yogi ausgebildet wurde. Seitdem meditiere ich täglich zweimal – nicht als Leistung, sondern als festen stillen Raum in meinem eigenen Alltag.",
   ],
   [
-    "Kristályhangzás",
-    "A rajongásból megalapozott képzés lett",
-    "Később felfedeztem a kristály hangtálak világát. Lenyűgözött a tisztaságuk, hosszú lecsengésük és a tibeti tálaktól teljesen eltérő hangszínük. Mivel ezeket a hangszereket nemcsak ösztönösen, hanem felelősen és megalapozott tudással szerettem volna használni, kristály hangtálas képzést végeztem.",
+    "Kristallklang",
+    "Aus Faszination wurde fundierte Ausbildung",
+    "Später entdeckte ich die Welt der Kristallklangschalen. Mich faszinierten ihre Klarheit, ihr langes Nachklingen und die ganz andere Klangfarbe gegenüber den tibetischen Schalen. Weil ich diese Instrumente nicht nur intuitiv, sondern verantwortungsvoll und fundiert einsetzen wollte, absolvierte ich eine Ausbildung im Bereich der Kristallklangschalen.",
   ],
   [
-    "Ma",
-    "Saját hangtér Mülheimben",
-    "Ma az emberekkel végzett szakmai tapasztalatomat, saját meditációs gyakorlatomat és a hangtálaimat kapcsolom össze egy nyugodt, személyre szabott szolgáltatásban. Fontos számomra, hogy nálam ne kelljen „működnöd”. Megérkezhetsz, hallgathatsz, és megfigyelheted, mi esik jól neked abban a pillanatban.",
+    "Heute",
+    "Ein eigener Klangraum in Mülheim",
+    "Heute verbinde ich meine berufliche Erfahrung mit Menschen, meine persönliche Meditationspraxis und meine Klangschalen in einem ruhigen, individuellen Angebot. Mir ist wichtig, dass du nicht funktionieren musst. Du darfst ankommen, zuhören und schauen, was sich für dich in diesem Moment stimmig anfühlt.",
   ],
 ];
 
@@ -44,66 +44,66 @@ export default function UeberMich() {
     localBusinessSchema(),
     personSchema(),
     breadcrumbSchema([
-      { name: "Főoldal", path: "/" },
-      { name: "Rólam", path: "/ueber-mich" },
+      { name: "Startseite", path: "/" },
+      { name: "Über mich", path: "/ueber-mich" },
     ]),
   ];
 
   return (
     <>
       <Seo
-        title="Teodora Abel – hangmeditáció Mülheimben"
-        description="Teodora Abel 15 év gyógypedagógiai gondozásról, nepáli utazásáról, mindennapi meditációs gyakorlatáról és mülheimi kristály hangtálas képzéséről."
+        title="Über Teodora Abel – Klangmeditation Mülheim"
+        description="Teodora Abel über 15 Jahre Heilerziehungspflege, ihre Nepal-Reise, tägliche Meditationspraxis und die Ausbildung mit Kristallklangschalen in Mülheim."
         path="/ueber-mich"
         schema={schemas}
       />
       <SiteShell>
         <PageHero
-          kicker="Teodora Abelről"
-          title="A kereséstől a megérkezésig. Az én utam a hangokhoz."
-          text="Teodora Abel vagyok, 44 éves, és 15 éve dolgozom gyógypedagógiai gondozóként fogyatékossággal élő emberekkel. Ez a munka, a saját meditációs gyakorlatom és a hangtálak iránti szeretetem határozza meg azt, ahogyan ma az emberekhez fordulok a hangtérben."
+          kicker="Über Teodora Abel"
+          title="Vom Suchen zum Ankommen. Meine Reise zu den Klängen."
+          text="Ich bin Teodora Abel, 44 Jahre alt, und begleite seit 15 Jahren als Heilerziehungspflegerin Menschen mit Behinderung. Diese Arbeit, meine eigene Meditationspraxis und meine Liebe zu Klangschalen prägen heute die Art, wie ich Menschen in meinem Klangraum begegne."
           image={IMAGES.studio}
-          imageAlt="Nyugodt tér hangmeditációhoz Teodora Abelnél Mülheimben"
+          imageAlt="Ruhiger Raum für Klangmeditation bei Teodora Abel in Mülheim"
         />
 
         <Section
-          kicker="A történetem"
-          title="A hangok nem hirtelen jelentek meg az életemben – egy hosszú személyes út részei."
-          intro="Nemcsak azt szeretném elmondani, mit kínálok ma, hanem azt is, miért jelent számomra személyesen ennyit ez a munka."
+          kicker="Meine Geschichte"
+          title="Die Klänge kamen nicht plötzlich in mein Leben – sie sind Teil eines langen persönlichen Weges."
+          intro="Ich möchte dir nicht nur erzählen, was ich heute anbiete, sondern auch, warum diese Arbeit für mich persönlich so viel bedeutet."
         >
           <Grid templateColumns={{ base: "1fr", lg: "1fr 1fr" }} gap={{ base: 6, lg: 10 }} maxW="1120px">
             <Box>
               <Text color="#6C5438" fontSize={{ base: "16px", md: "17px" }} lineHeight="1.9">
-                Már fiatal felnőttként észrevettem, hogy sok mindent különösen finoman érzékelek. Mindig érdekeltek a hangulatok, apró változások és azok a dolgok, amelyeket az emberek néha nem mondanak ki. Idővel ez az érzékenység egyre inkább a meditáció, a spiritualitás és annak kérdése felé vezetett, hogyan találhatunk vissza önmagunkhoz a gyakran zajos hétköznapokban.
+                Schon als junge Erwachsene habe ich gemerkt, dass ich vieles sehr fein wahrnehme. Stimmungen, kleine Veränderungen und das, was Menschen manchmal nicht aussprechen, haben mich immer interessiert. Mit der Zeit führte mich diese Feinfühligkeit immer stärker zu Meditation, Spiritualität und der Frage, wie wir im oft lauten Alltag wieder einen ruhigeren Zugang zu uns selbst finden können.
               </Text>
               <Text mt={5} color={C.muted} fontSize="15px" lineHeight="1.9">
-                Ugyanakkor az emberekkel végzett munkám mindig is fontos része volt az életemnek. Tizenöt éve dolgozom gyógypedagógiai gondozóként fogyatékossággal élő emberekkel. Nap mint nap megtapasztalom, mennyire különbözőek lehetnek az igények – és mennyit számít, ha valakit ítélkezés, időnyomás és merev elvárások nélkül kísérnek.
+                Gleichzeitig war und ist meine Arbeit mit Menschen ein wichtiger Teil meines Lebens. Seit 15 Jahren arbeite ich als Heilerziehungspflegerin mit Menschen mit Behinderung. Dort erlebe ich jeden Tag, wie unterschiedlich Bedürfnisse sein können – und wie viel es ausmacht, wenn jemand ohne Bewertung, Zeitdruck oder starre Erwartung begleitet wird.
               </Text>
             </Box>
             <Box>
               <Text color={C.muted} fontSize="15px" lineHeight="1.9">
-                Egy több hónapos nepáli utazás később fordulóponttá vált. Intenzíven foglalkoztam meditációval és buddhizmussal, és közelebbről megismertem a tibeti hangtálakat és gongokat. Különösen a mély hangok, hosszú rezonanciák és az érezhető rezgések kombinációja ragadott magával.
+                Eine monatelange Reise durch Nepal wurde später zu einem Wendepunkt. Ich beschäftigte mich dort intensiv mit Meditation und Buddhismus und lernte tibetische Klangschalen und Gongs näher kennen. Besonders die Mischung aus tiefen Tönen, langen Resonanzen und der spürbaren Schwingung hat mich nicht mehr losgelassen.
               </Text>
               <Text mt={5} color={C.muted} fontSize="15px" lineHeight="1.9">
-                Hazatérve tovább mélyítettem a meditációs gyakorlatomat. Doris Heil révén megismertem a transzcendentális meditációt; azóta naponta kétszer meditálok. Később felfedeztem a kristály hangtálakat, és ezen a területen megalapozott képzést végeztem. Ma mindezek az utak a hangstúdiómban találkoznak.
+                Wieder zu Hause vertiefte ich meine Meditationspraxis weiter. Über Doris Heil kam ich zur Transzendentalen Meditation; seitdem meditiere ich zweimal täglich. Später entdeckte ich Kristallklangschalen und absolvierte eine fundierte Ausbildung in diesem Bereich. Heute treffen all diese Wege in meinem Klangstudio zusammen.
               </Text>
             </Box>
           </Grid>
         </Section>
 
         <Section
-          kicker="A szemléletem"
-          title="Jelenlét a teljesítmény előtt."
-          intro="A tudatos jelenlétnek tér kell – a relaxáció pedig úgy is megszülethet, hogy nem kell érte teljesítened."
+          kicker="Meine Haltung"
+          title="Präsenz vor Performance."
+          intro="Achtsamkeit braucht Raum – und Entspannung darf entstehen, ohne dass du dafür etwas leisten musst."
         >
           <Grid templateColumns={{ base: "1fr", md: "1fr 1fr" }} gap={4}>
             <Flex bg={C.mist} rounded="26px" p={{ base: 6, md: 7 }} minH="280px" direction="column" justify="space-between">
-              <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color={C.moss}>Tudatos jelenlét és tér</Text>
-              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="#674F35">„A hangjaim nem azt akarják megmondani, hogyan kellene érezned magad. Időt adnak arra, hogy újra megérkezz önmagadhoz.”</Text>
+              <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color={C.moss}>Achtsamkeit & Raum</Text>
+              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="#674F35">„Meine Klänge sollen dir nicht sagen, wie du dich fühlen musst. Sie geben dir Zeit, wieder bei dir selbst anzukommen.“</Text>
             </Flex>
             <Flex bg={C.mossDark} color="white" rounded="26px" p={{ base: 6, md: 7 }} minH="280px" direction="column" justify="space-between">
-              <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color="rgba(255,255,255,.55)">Nincs teljesítési kényszer</Text>
-              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="rgba(255,255,255,.92)">„Nálam nem kell tudnod semmit, teljesítened semmit, és semmit sem kell tökéletesen csinálnod.”</Text>
+              <Text fontSize="10px" fontWeight="800" letterSpacing=".12em" textTransform="uppercase" color="rgba(255,255,255,.55)">Kein Leistungsdruck</Text>
+              <Text fontFamily="Georgia, serif" fontSize={{ base: "22px", md: "26px" }} lineHeight="1.5" color="rgba(255,255,255,.92)">„Bei mir musst du nichts können, nichts leisten und nichts richtig machen.“</Text>
             </Flex>
           </Grid>
         </Section>
@@ -112,8 +112,8 @@ export default function UeberMich() {
           <Box bg={C.paper} rounded={{ base: "26px", md: "36px" }} p={{ base: 6, md: 8 }} border="1px solid" borderColor={C.line}>
             <Grid templateColumns={{ base: "1fr", lg: "290px 1fr" }} gap={{ base: 8, lg: 14 }}>
               <Box>
-                <Kicker>Az utam</Kicker>
-                <Display mt={5}>Hat állomás, amelyek ma összeérnek.</Display>
+                <Kicker>Mein Weg</Kicker>
+                <Display mt={5}>Sechs Stationen, die heute zusammenkommen.</Display>
               </Box>
               <Box className="session-track">
                 {journey.map(([tag, title, text], index) => (
@@ -137,15 +137,15 @@ export default function UeberMich() {
           <Container maxW="1400px" px={{ base: 3, md: 5 }}>
             <Grid templateColumns={{ base: "1fr", lg: ".9fr 1.1fr" }} gap={4}>
               <Box position="relative">
-                <Photo src={IMAGES.certificate} alt="Teodora Abel kristály hangtálas munkához kapcsolódó képzési tanúsítványa" height={{ base: "520px", md: "700px" }} position="center" />
+                <Photo src={IMAGES.certificate} alt="Ausbildungszertifikat von Teodora Abel für die Arbeit mit Kristallklangschalen" height={{ base: "520px", md: "700px" }} position="center" />
               </Box>
               <Flex bg={C.slate} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between">
-                <Kicker>Képzés és tapasztalat</Kicker>
+                <Kicker>Ausbildung & Erfahrung</Kicker>
                 <Box>
-                  <Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Tapasztalat, képzés és rengeteg mindennapi munka emberekkel.</Heading>
-                  <Text mt={5} color="#776A5A" fontSize="14px" lineHeight="1.8">A kristály hangtálakkal végzett munkámhoz megalapozott képzést végeztem. Ehhez társul 15 év gyógypedagógiai gondozói szakmai tapasztalat – ez a háttér ma is meghatározza nyugodt, egyéni kísérésemet.</Text>
-                  <Text mt={4} color="#776A5A" fontSize="14px" lineHeight="1.8">Továbbra is teljes munkaidőben dolgozom fogyatékossággal élő emberekkel. Ezért a hangtálas alkalmakat és a személyes időpont-egyeztetést hétfőtől szombatig 15:00 és 19:00 között tartom.</Text>
-                  <Notice mt={5}><strong>Fontos:</strong> A hangmeditációm relaxációs és személyes kísérő szolgáltatás. Nem orvosi, pszichoterápiás vagy természetgyógyászati kezelés, és nem helyettesít szükséges szakellátást.</Notice>
+                  <Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Erfahrung, Ausbildung und ganz viel tägliche Arbeit mit Menschen.</Heading>
+                  <Text mt={5} color="#776A5A" fontSize="14px" lineHeight="1.8">Für meine Arbeit mit Kristallklangschalen habe ich eine fundierte Ausbildung absolviert. Dazu kommen 15 Jahre Berufserfahrung als Heilerziehungspflegerin – Erfahrung, die meine ruhige und individuelle Begleitung bis heute prägt.</Text>
+                  <Text mt={4} color="#776A5A" fontSize="14px" lineHeight="1.8">Ich arbeite weiterhin in Vollzeit mit Menschen mit Behinderung. Deshalb finden meine Klangsitzungen und die persönliche Terminvereinbarung montags bis samstags zwischen 15:00 und 19:00 Uhr statt.</Text>
+                  <Notice mt={5}><strong>Wichtig:</strong> Meine Klangmeditation ist ein Angebot zur Entspannung und persönlichen Begleitung. Sie ist keine medizinische, psychotherapeutische oder heilkundliche Behandlung und ersetzt keine notwendige fachliche Behandlung.</Notice>
                 </Box>
               </Flex>
             </Grid>
@@ -154,13 +154,13 @@ export default function UeberMich() {
 
         <Container maxW="1400px" px={{ base: 3, md: 5 }}>
           <Grid templateColumns={{ base: "1fr", lg: "1.15fr .85fr" }} gap={4}>
-            <Photo src={IMAGES.bowls} alt="Kristály- és tibeti hangtálaim" height={{ base: "390px", md: "530px" }} />
+            <Photo src={IMAGES.bowls} alt="Meine Kristall- und tibetischen Klangschalen" height={{ base: "390px", md: "530px" }} />
             <Flex bg={C.paper} rounded="32px" p={{ base: 6, md: 8 }} direction="column" justify="space-between" border="1px solid" borderColor={C.line}>
-              <Kicker>Ma</Kicker>
+              <Kicker>Heute</Kicker>
               <Box>
-                <Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Személyes szolgáltatás, nem merev program.</Heading>
-                <Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">Minden hangmeditáció igazodhat az aznapi állapotodhoz, élethelyzetedhez és igényeidhez. Fontosabb számomra, hogy számodra megfelelőnek érződjön, mint hogy minden alkalom pontosan ugyanúgy történjen.</Text>
-                <Flex mt={6} gap={3} wrap="wrap"><Action href={SITE.phoneHref}>Személyes kapcsolatfelvétel</Action><Action href="/klangmeditation" secondary>A hangtálaim</Action></Flex>
+                <Heading fontSize={{ base: "29px", md: "38px" }} lineHeight="1.04" letterSpacing="-.045em" fontWeight="560">Ein persönliches Angebot, kein festes Programm.</Heading>
+                <Text mt={5} color={C.muted} fontSize="14px" lineHeight="1.8">Jede Klangmeditation darf sich an deine Tagesform, deine Lebenssituation und deine Bedürfnisse anpassen. Mir ist wichtiger, dass es sich für dich stimmig anfühlt, als dass jeder Termin exakt gleich abläuft.</Text>
+                <Flex mt={6} gap={3} wrap="wrap"><Action href={SITE.phoneHref}>Persönlich kennenlernen</Action><Action href="/klangmeditation" secondary>Meine Klangschalen</Action></Flex>
               </Box>
             </Flex>
           </Grid>
