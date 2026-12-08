@@ -1,5 +1,6 @@
 import Head from "next/head";
 import { SITE } from "../data/site";
+import { absoluteUrl } from "../lib/urls";
 
 export default function Seo({
   title,
@@ -10,19 +11,27 @@ export default function Seo({
   schema = [],
   noindex = false,
 }) {
-  const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
-  const canonical = baseUrl ? `${baseUrl}${path}` : null;
-  const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+  const canonical = absoluteUrl(path);
+  const fullTitle = title.includes(SITE.name)
+    ? title
+    : `${title} | ${SITE.name}`;
   const schemas = (Array.isArray(schema) ? schema : [schema]).filter(Boolean);
+
+  const robots = noindex
+    ? "noindex,nofollow"
+    : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
 
   return (
     <Head>
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
-      <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+      <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover"
+      />
       <meta name="theme-color" content="#f7f2e8" />
-      <meta name="robots" content={noindex ? "noindex,nofollow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
-      <meta name="googlebot" content={noindex ? "noindex,nofollow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
+      <meta name="robots" content={robots} />
+      <meta name="googlebot" content={robots} />
       <meta name="author" content={SITE.name} />
       <meta name="geo.region" content="DE-NW" />
       <meta name="geo.placename" content={SITE.city} />
@@ -47,7 +56,9 @@ export default function Seo({
         <script
           key={index}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(item) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(item).replace(/</g, "\\u003c"),
+          }}
         />
       ))}
     </Head>

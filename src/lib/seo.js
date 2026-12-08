@@ -1,9 +1,5 @@
 import { PRICES, SITE } from "../data/site";
-
-export function absoluteUrl(path = "/") {
-  const base = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
-  return base ? `${base}${path}` : undefined;
-}
+import { absoluteUrl, siteUrl } from "./urls";
 
 export function localBusinessSchema() {
   const url = absoluteUrl("/");
@@ -12,7 +8,8 @@ export function localBusinessSchema() {
     "@type": "LocalBusiness",
     ...(url ? { "@id": `${url}#business`, url } : {}),
     name: `${SITE.name} – ${SITE.claim}`,
-    description: "Persönliche Klangmeditation mit Kristall- und tibetischen Klangschalen in Mülheim an der Ruhr sowie ausgewählte Vor-Ort-Angebote.",
+    description:
+      "Persönliche Klangmeditation mit Kristall- und tibetischen Klangschalen in Mülheim an der Ruhr sowie ausgewählte Vor-Ort-Angebote.",
     telephone: SITE.phoneE164,
     email: SITE.email,
     image: SITE.seoImage,
@@ -28,7 +25,14 @@ export function localBusinessSchema() {
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
         opens: "15:00",
         closes: "19:00",
       },
@@ -37,7 +41,7 @@ export function localBusinessSchema() {
 }
 
 export function breadcrumbSchema(items) {
-  const base = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
+  const base = siteUrl();
   if (!base) return null;
   return {
     "@context": "https://schema.org",
@@ -98,8 +102,14 @@ export function personSchema() {
     name: SITE.name,
     email: SITE.email,
     jobTitle: "Heilerziehungspflegerin",
-    description: "Anbieterin für Klangmeditation und ganzheitliche Entspannung in Mülheim an der Ruhr mit Ausbildung im Bereich Kristallklangschalen.",
-    knowsAbout: ["Klangmeditation", "Kristallklangschalen", "Tibetische Klangschalen", "Meditation"],
+    description:
+      "Anbieterin für Klangmeditation und ganzheitliche Entspannung in Mülheim an der Ruhr mit Ausbildung im Bereich Kristallklangschalen.",
+    knowsAbout: [
+      "Klangmeditation",
+      "Kristallklangschalen",
+      "Tibetische Klangschalen",
+      "Meditation",
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE.street,

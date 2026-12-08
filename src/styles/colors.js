@@ -1,0 +1,15 @@
+export const colors = {
+  bg: "#F7F2E8",
+  paper: "#FFFDF8",
+  ink: "#493B2B",
+  muted: "#756A5C",
+  line: "#DED2BF",
+  accent: "#9A7A49",
+  accentDark: "#695237",
+  beige: "#EFE2CC",
+  warmBeige: "#EFE5D4",
+  softBg: "#F2EBDD",
+  gold: "#B68D4F",
+  goldSoft: "#E8D2AE",
+  sand: "#F4EBDD",
+};
